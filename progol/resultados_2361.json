@@ -1,0 +1,37 @@
+{
+ "corte": "2026-11-29 07:50 CDMX",
+ "nota": "Solo marcadores a 90 minutos mas compensacion. P1, P2, P3 y P14 vienen de UNA sola fuente (quinielaganadora.com, marcador de partido completo); en ninguno hubo tiempo extra posible o necesario: cuartos de Liga MX no llevan tiempo extra, La Paz gano 3-1 y perdio la final 4-5 en el global, y un 2-1 en MLS no es marcador de penales. P4 confirmado en ESPN: FT, goles al 13, 31, 42, 45+2, 59 y 73. Faltan los nueve partidos del domingo 29.",
+ "partidos": {
+  "P1": {
+   "marcador": "0-2",
+   "res": "V",
+   "fecha": "2026-11-29",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P2": {
+   "marcador": "2-2",
+   "res": "E",
+   "fecha": "2026-11-29",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P3": {
+   "marcador": "3-1",
+   "res": "L",
+   "fecha": "2026-11-29",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P14": {
+   "marcador": "2-1",
+   "res": "L",
+   "fecha": "2026-11-29",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P4": {
+   "marcador": "4-2",
+   "res": "L",
+   "fecha": "2026-11-29",
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401870042",
+   "fuente2": "https://quinielaganadora.com/progol-2361-resultados/"
+  }
+ }
+}

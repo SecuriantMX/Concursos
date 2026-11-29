@@ -324,3 +324,11 @@ Progol 2361: ningún partido jugado todavía; el primero es hoy a las 11:30.
 Nota práctica: con Firecrawl sin créditos, la mascarilla oficial en PDF sí se deja leer con TinyFish fetch_content sobre loterianacional.gob.mx (sin "www"). El texto sale sin maquetación; la fila de premios se reconoce multiplicando ganadores por premio contra el total.
 
 Pesos: sin cambio.
+
+### 2026-11-29, Progol 2361 con 5 de 14 partidos
+
+Marcadores del sábado: P1 América 0-2 Monterrey (V), P2 Atlas 2-2 Toluca (E), P3 La Paz 3-1 Morelia (L), P4 México Femenil 4-2 Haití Femenil (L, confirmado en ESPN: sin tiempo extra) y P14 Charlotte 2-1 Chicago (L). Los otros cuatro vienen de quinielaganadora.com, una sola fuente.
+
+El boleto lleva 3 de 5. Fallos: P1 (América sencillo con 44%, ganó Monterrey, que tenía 27%) y P2 (Toluca sencillo con 42%, empataron, 25%). Lo más que puede hacer es 12. Faltan los nueve del domingo.
+
+Modelo contra mercado en estos 5: +0.008 ± 0.004 de log-loss a favor del modelo; es muy poca muestra y en cuatro de los cinco el modelo es el mercado. Acumulado: modelo 0.987 y mercado 0.992. Pesos: sin cambio (mínimo 60 partidos con los dos estimadores).
