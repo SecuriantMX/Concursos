@@ -331,4 +331,4 @@ Marcadores del sábado: P1 América 0-2 Monterrey (V), P2 Atlas 2-2 Toluca (E), 
 
 El boleto lleva 3 de 5. Fallos: P1 (América sencillo con 44%, ganó Monterrey, que tenía 27%) y P2 (Toluca sencillo con 42%, empataron, 25%). Lo más que puede hacer es 12. Faltan los nueve del domingo.
 
-Modelo contra mercado en estos 5: +0.008 ± 0.004 de log-loss a favor del modelo; es muy poca muestra y en cuatro de los cinco el modelo es el mercado. Acumulado: modelo 0.987 y mercado 0.992. Pesos: sin cambio (mínimo 60 partidos con los dos estimadores).
+Modelo contra mercado en estos 5: +0.008 ± 0.004 de log-loss a favor del modelo; es muy poca muestra: solo P1, P2 y P14 llevan Poisson; en P3 y P4 el modelo es el mercado. Acumulado: modelo 0.987 y mercado 0.992. Pesos: sin cambio (mínimo 60 partidos con los dos estimadores).
