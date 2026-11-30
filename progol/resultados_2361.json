@@ -1,6 +1,6 @@
 {
- "corte": "2026-11-29 07:50 CDMX",
- "nota": "Solo marcadores a 90 minutos mas compensacion. P1, P2, P3 y P14 vienen de UNA sola fuente (quinielaganadora.com, marcador de partido completo); en ninguno hubo tiempo extra posible o necesario: cuartos de Liga MX no llevan tiempo extra, La Paz gano 3-1 y perdio la final 4-5 en el global, y un 2-1 en MLS no es marcador de penales. P4 confirmado en ESPN: FT, goles al 13, 31, 42, 45+2, 59 y 73. Faltan los nueve partidos del domingo 29.",
+ "corte": "2026-11-30 07:50 CDMX",
+ "nota": "Los 14 partidos con marcador a 90 minutos. Todos menos P4 vienen de UNA sola fuente (quinielaganadora.com); los nueve del domingo son jornadas de liga, sin tiempo extra. Falta cotejar la combinacion oficial y los premios: la mascarilla del 30-nov aun no estaba publicada a las 07:47 CDMX y la del 29-nov no trae el concurso 2361.",
  "partidos": {
   "P1": {
    "marcador": "0-2",
@@ -32,6 +32,60 @@
    "fecha": "2026-11-29",
    "fuente": "https://www.espn.com/soccer/match/_/gameId/401870042",
    "fuente2": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P5": {
+   "marcador": "1-2",
+   "res": "V",
+   "fecha": "2026-11-30",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P6": {
+   "marcador": "1-2",
+   "res": "V",
+   "fecha": "2026-11-30",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P7": {
+   "marcador": "2-2",
+   "res": "E",
+   "fecha": "2026-11-30",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P8": {
+   "marcador": "3-0",
+   "res": "L",
+   "fecha": "2026-11-30",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P9": {
+   "marcador": "2-2",
+   "res": "E",
+   "fecha": "2026-11-30",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P10": {
+   "marcador": "3-2",
+   "res": "L",
+   "fecha": "2026-11-30",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P11": {
+   "marcador": "1-3",
+   "res": "V",
+   "fecha": "2026-11-30",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P12": {
+   "marcador": "1-1",
+   "res": "E",
+   "fecha": "2026-11-30",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
+  },
+  "P13": {
+   "marcador": "3-0",
+   "res": "L",
+   "fecha": "2026-11-30",
+   "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
   }
  }
 }
