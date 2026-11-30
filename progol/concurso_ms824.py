@@ -36,6 +36,7 @@ En todos cuenta solo el marcador a 90 minutos.
 PARTIDOS = [
     # M1: Liga MX Apertura 2026 / Semifinal, partido de ida. 2026-12-03 21:00. Estadio BBVA (Monterrey). Lectura: 2026-11-30 16:58
     #   promedio del comparador (no entra al calculo): 2.3/3.32/2.9 con 11 casas
+    #   referencia del segundo lector: 2.4/3.2/3 (DraftKings via ESPN (provider DraftKings, moneyline home +140 / draw +)
     #   fila descartada: BetMGM: terna identica a otra casa
     #   fuente: https://www.betexplorer.com/football/mexico/liga-mx/monterrey-guadalajara-chivas/rkhP3LFj/
     dict(id='M1', local='Monterrey', visita='Guadalajara', tipo='club', neutral=False,
@@ -58,6 +59,7 @@ PARTIDOS = [
          ]),
     # M2: Liga MX Apertura 2026 / Semifinal, partido de ida. 2026-12-02 20:00. Estadio Nemesio Diez (Toluca). Lectura: 2026-11-30 16:58
     #   promedio del comparador (no entra al calculo): 1.95/3.68/3.32 con 13 casas
+    #   referencia del segundo lector: 2.04/3.79/3.4 (Pinnacle. L y V en https://agentbets.ai/odds/pinnacle/mexico-ligamx/ ()
     #   fila descartada: BetMGM: terna identica a otra casa
     #   fuente: https://www.betexplorer.com/football/mexico/liga-mx/toluca-cruz-azul/vg3oB3NG/
     #   fuente: https://www.oddsmath.com/football/mexico/primera-division-1438/2026-12-02/toluca-vs-cruz-azul-5164856/

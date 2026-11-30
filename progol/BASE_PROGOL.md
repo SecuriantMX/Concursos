@@ -342,3 +342,19 @@ El boleto terminó en 8 de 14 y no cobra. Esperaba 8.69; quedar en 8 o menos ten
 Modelo contra mercado en los 14: +0.0025 ± 0.0017 de log-loss a favor del modelo (solo cuatro partidos llevan Poisson). Acumulado: modelo 1.000 y mercado 1.004 en 65 partidos; el favorito del mercado ganó 7 de 14 aquí y 32 de 64 en total. Pesos: sin cambio (17 partidos con mercado y Elo, mínimo 60). Sin regla nueva.
 
 Pendiente: combinación oficial y premios. La mascarilla del 30-nov no estaba publicada a las 07:47 y la del 29-nov no trae el concurso 2361.
+
+### 2026-11-30, boleto de Media Semana 824 (modo completo)
+
+El usuario mandó la captura de la boleta a las 16:55; los flujos de agentes siguen activados.
+
+Oficial (mascarilla del 26-nov, imagen "Quiniela de la Semana" y portada de Lotería Nacional): concurso 824, venta hasta el martes 1-dic a las 21:00, sencilla $15, juegos del 2 y 3 de diciembre. La lista coincide con la captura en los 9 partidos. Bolsa: no encontrada. Esta vez sí se leyeron los porcentajes de venta del público (imagen oficial, "acumulados al domingo 29 de noviembre"; cada fila suma 100).
+
+Momios: una fila por casa, leídos a las 16:58; entre 12 y 14 casas válidas por partido. El segundo lector confirmó local, horario y competencia en los 9. En M3 a M9 releyó las filas en su página y coinciden. En M1 y M2 no pudo abrir la misma página: comparó contra otras fuentes, coincidieron 3 de 8 y el resto eran fotos de la mañana; encontró además Pinnacle para M2 (2.04/3.79/3.40), coherente con las 13 casas leídas. M8 y M9 son de copa alemana: mercado a 90 minutos.
+
+xG: footystats, la fuente de siempre; entra solo en M1 y M2 (9 y 10 partidos por lado). El agente propuso statz.ai con solo la fase regular; no se usó para no mezclar modelos de xG entre concursos. Queda anotado como contraste en concurso_ms824.py.
+
+Boleto de $1,080 (2 triples, 3 dobles): 1:LEV 2:LV 3:V 4:L 5:L 6:LEV 7:LV 8:L 9:LV. P(9) = 4.88%, P(8) = 19.3%. Con solo mercado sale el mismo. El segundo mejor (doble en M8 en lugar de M9) da 4.85%: empate técnico; se entrega el primero y no se cambia por diferencias de ese tamaño.
+
+Contra el público: el boleto cubre combinaciones que juntan 7.7% de lo que marca el público, contra 4.9% de probabilidad propia. El público carga más que el mercado a Real Madrid (79% contra 67%), Dortmund (61% contra 49%) y Leverkusen (57% contra 49%).
+
+Código: la estimación por partido pasó a estimacion.py, con una prueba que la amarra a lo guardado del 2361. Consumo de los agentes: unos 2.6 millones de tokens.
