@@ -262,6 +262,24 @@ def prueba_auditoria_2359():
         shutil.rmtree(tmp)
 
 
+def prueba_estimacion():
+    """estimacion.estimar da, partido por partido, lo mismo que quedo guardado al armar el Progol 2361."""
+    import concurso_2361 as C
+    import estimacion as E
+    guardado = {f["id"]: f for f in json.load(open(os.path.join(AQUI, "salida_2361.json")))["partidos"]}
+    con_poisson = 0
+    for p in C.PARTIDOS:
+        e, g = E.estimar(p, C), guardado[p["id"]]
+        assert all(cerca(a, b, 1e-12) for a, b in zip(e["p"], g["p"])), p["id"]
+        assert e["conf"] == g["conf"] and cerca(e["ic"], g["ic"], 1e-12)
+        con_poisson += e["comp"]["poisson"] is not None
+    assert con_poisson == 4  # P1, P2, P13 y P14: los unicos con 8 o mas partidos por lado
+    # con la muestra corta el Poisson no entra y el resultado es el mercado solo
+    p = dict(C.PARTIDOS[4])
+    assert min(p["xg_n"]) < C.MIN_XG and E.estimar(p, C)["comp"]["poisson"] is None
+    assert E.estimar(p, C)["pesos"] == {"mercado": 1.0}
+
+
 if __name__ == "__main__":
     for nombre, f in sorted(globals().items()):
         if nombre.startswith("prueba_"):
