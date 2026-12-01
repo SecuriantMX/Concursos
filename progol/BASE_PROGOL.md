@@ -358,3 +358,13 @@ Boleto de $1,080 (2 triples, 3 dobles): 1:LEV 2:LV 3:V 4:L 5:L 6:LEV 7:LV 8:L 9:
 Contra el público: el boleto cubre combinaciones que juntan 7.7% de lo que marca el público, contra 4.9% de probabilidad propia. El público carga más que el mercado a Real Madrid (79% contra 67%), Dortmund (61% contra 49%) y Leverkusen (57% contra 49%).
 
 Código: la estimación por partido pasó a estimacion.py, con una prueba que la amarra a lo guardado del 2361. Consumo de los agentes: unos 2.6 millones de tokens.
+
+### 2026-12-01, cierre oficial del Progol 2361
+
+Combinación oficial (mascarilla del 30-nov): V E L L V V E L E L V E L L. Coincide con las 14 letras registradas. El boleto quedó en 8 de 14, sin premio.
+
+Premios oficiales: 14 aciertos, 2 quinielas, $4,475,409.37; 13 aciertos, 20, $71,372.94; 12 aciertos, 138, $9,050.91; 11 aciertos, 1,078, $1,158.65; 10 aciertos, 6,360, $224.44. Revancha 7 aciertos: 269 quinielas, $12,836.48. Bolsa garantizada del siguiente: 5 millones.
+
+Referencia para lo que paga cada jornada con 10 aciertos: $123.41 en el 2359, $825.74 en el 2360 y $224.44 en el 2361.
+
+Media Semana 824: sin partidos jugados (empiezan el miércoles 2). Progol 2362 ya está a la venta hasta el viernes 4 a las 21:00. Pesos: sin cambio.

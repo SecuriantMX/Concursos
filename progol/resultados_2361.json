@@ -1,6 +1,6 @@
 {
- "corte": "2026-11-30 07:50 CDMX",
- "nota": "Los 14 partidos con marcador a 90 minutos. Todos menos P4 vienen de UNA sola fuente (quinielaganadora.com); los nueve del domingo son jornadas de liga, sin tiempo extra. Falta cotejar la combinacion oficial y los premios: la mascarilla del 30-nov aun no estaba publicada a las 07:47 CDMX y la del 29-nov no trae el concurso 2361.",
+ "corte": "2026-12-01 07:50 CDMX",
+ "nota": "Concurso cerrado. Las 14 letras registradas coinciden con la combinacion oficial (mascarilla del 30-nov).",
  "partidos": {
   "P1": {
    "marcador": "0-2",
@@ -87,5 +87,53 @@
    "fecha": "2026-11-30",
    "fuente": "https://quinielaganadora.com/progol-2361-resultados/"
   }
+ },
+ "oficial": {
+  "combinacion_progol": "V E L L V V E L E L V E L L",
+  "combinacion_revancha": "L E E E E V L",
+  "premios_progol": [
+   [
+    14,
+    2,
+    4475409.37
+   ],
+   [
+    13,
+    20,
+    71372.94
+   ],
+   [
+    12,
+    138,
+    9050.91
+   ],
+   [
+    11,
+    1078,
+    1158.65
+   ],
+   [
+    10,
+    6360,
+    224.44
+   ]
+  ],
+  "premios_revancha": [
+   [
+    7,
+    269,
+    12836.48
+   ]
+  ],
+  "columnas_premios": [
+   "aciertos",
+   "quinielas ganadoras",
+   "premio por quiniela sencilla"
+  ],
+  "total_progol": 14303766.22,
+  "bolsa_siguiente_progol": 5000000,
+  "fuente": "https://loterianacional.gob.mx/Documentos/juegos/Concursosysorteos/Mascarillas/resultados%202026-11-30.pdf",
+  "leido": "2026-12-01 07:46 CDMX",
+  "nota": "El PDF se leyo como texto sin maquetacion; las filas de premios se identificaron porque ganadores por premio suman exactamente el total del concurso (7,598 quinielas, $14,303,766.22) y 269 x 12,836.48 = 3,453,013.12 en Revancha."
  }
 }
