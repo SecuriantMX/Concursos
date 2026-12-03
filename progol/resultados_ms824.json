@@ -1,0 +1,57 @@
+{
+ "corte": "2026-12-03 07:50 CDMX",
+ "nota": "Solo marcadores a 90 minutos mas compensacion. M2 a M7 vienen de UNA sola fuente (quinielaganadora.com); son liga o ida de semifinal, sin tiempo extra. M8 y M9 son de copa y se confirmaron en ESPN con los minutos de los goles: Leverkusen-Leipzig iba 3-3 a los 90 (goles al 17, 36, 38, 53, 66 y 74) y Leipzig gano 4-5 en tiempo extra; Frankfurt-Dortmund termino 5-2 en 90 minutos. Falta M1, que se juega el 3-dic a las 21:00.",
+ "partidos": {
+  "M2": {
+   "marcador": "2-1",
+   "res": "L",
+   "fecha": "2026-12-03",
+   "fuente": "https://quinielaganadora.com/progol-media-semana-824-resultados/"
+  },
+  "M3": {
+   "marcador": "0-4",
+   "res": "V",
+   "fecha": "2026-12-03",
+   "fuente": "https://quinielaganadora.com/progol-media-semana-824-resultados/"
+  },
+  "M4": {
+   "marcador": "2-1",
+   "res": "L",
+   "fecha": "2026-12-03",
+   "fuente": "https://quinielaganadora.com/progol-media-semana-824-resultados/"
+  },
+  "M5": {
+   "marcador": "2-1",
+   "res": "L",
+   "fecha": "2026-12-03",
+   "fuente": "https://quinielaganadora.com/progol-media-semana-824-resultados/"
+  },
+  "M6": {
+   "marcador": "0-0",
+   "res": "E",
+   "fecha": "2026-12-03",
+   "fuente": "https://quinielaganadora.com/progol-media-semana-824-resultados/"
+  },
+  "M7": {
+   "marcador": "2-1",
+   "res": "L",
+   "fecha": "2026-12-03",
+   "fuente": "https://quinielaganadora.com/progol-media-semana-824-resultados/"
+  },
+  "M8": {
+   "marcador": "3-3",
+   "res": "E",
+   "fecha": "2026-12-03",
+   "fuente": "https://www.espn.com/soccer/scoreboard/_/league/ger.dfb_pokal/date/20261202",
+   "fuente2": "https://quinielaganadora.com/progol-media-semana-824-resultados/",
+   "nota": "3-3 a los 90 minutos; 4-5 tras el tiempo extra"
+  },
+  "M9": {
+   "marcador": "5-2",
+   "res": "L",
+   "fecha": "2026-12-03",
+   "fuente": "https://www.espn.com/soccer/scoreboard/_/league/ger.dfb_pokal/date/20261202",
+   "fuente2": "https://quinielaganadora.com/progol-media-semana-824-resultados/"
+  }
+ }
+}

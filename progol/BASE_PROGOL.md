@@ -368,3 +368,15 @@ Premios oficiales: 14 aciertos, 2 quinielas, $4,475,409.37; 13 aciertos, 20, $71
 Referencia para lo que paga cada jornada con 10 aciertos: $123.41 en el 2359, $825.74 en el 2360 y $224.44 en el 2361.
 
 Media Semana 824: sin partidos jugados (empiezan el miércoles 2). Progol 2362 ya está a la venta hasta el viernes 4 a las 21:00. Pesos: sin cambio.
+
+### 2026-12-03, Media Semana 824 con 8 de 9 partidos
+
+Marcadores del miércoles: M2 Toluca 2-1 Cruz Azul (L), M3 R. Sociedad 0-4 Real Madrid (V), M4 Barcelona 2-1 Atl. Madrid (L), M5 Aston Villa 2-1 Everton (L), M6 Bournemouth 0-0 Brighton (E), M7 Newcastle 2-1 Man. United (L), M8 Leverkusen 3-3 Leipzig a los 90 minutos (E; Leipzig ganó 4-5 en tiempo extra) y M9 Frankfurt 5-2 Dortmund (L). M8 y M9 confirmados en ESPN con los minutos de los goles; el resto, de quinielaganadora.com.
+
+El boleto lleva 7 de 8. Único fallo: M8, Leverkusen sencillo con 49%; el empate tenía 23%. M1 va con triple, así que termina en 8 de 9 y ya no puede hacer 9.
+
+Estimadores en los 8: modelo 0.901 y mercado 0.899 de log-loss (diferencia -0.001 ± 0.001); público 0.951. El público volvió a quedar peor que el mercado, como en el 822; la observación del 2359 sigue en 1. Acumulado: modelo 0.989 y mercado 0.992 en 73 partidos.
+
+Nota práctica: en partidos de copa, quinielaganadora.com mostró el marcador a 90 minutos (3-3) y no el final (4-5); aun así conviene confirmar con los minutos de los goles.
+
+Pesos: sin cambio. Sin regla nueva.
