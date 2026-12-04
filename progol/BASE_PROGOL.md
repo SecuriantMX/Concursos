@@ -380,3 +380,13 @@ Estimadores en los 8: modelo 0.901 y mercado 0.899 de log-loss (diferencia -0.00
 Nota práctica: en partidos de copa, quinielaganadora.com mostró el marcador a 90 minutos (3-3) y no el final (4-5); aun así conviene confirmar con los minutos de los goles.
 
 Pesos: sin cambio. Sin regla nueva.
+
+### 2026-12-04, Media Semana 824 con los 9 partidos
+
+M1 Monterrey 0-0 Guadalajara (E, iba con triple; quinielaganadora.com). El boleto terminó en 8 de 9. Único fallo: M8, Leverkusen sencillo con 49%, que iba 3-3 a los 90 minutos. Esperaba 6.6 aciertos; llegar a 8 o más tenía 24% de probabilidad.
+
+Estimadores en los 9: modelo 0.943 y mercado 0.941 de log-loss (diferencia -0.002 ± 0.001); público 0.993. Acumulado: modelo 0.993 y mercado 0.996 en 74 partidos; público 0.952 en 39. Empates: 18 contra 18.5 ± 3.7 esperados en 75 partidos.
+
+Pendiente: combinación oficial y premios. La mascarilla del 4-dic no estaba publicada a las 07:47 y la del 3-dic no trae el 824. Media Semana solo paga al mayor número de aciertos; sin el dato oficial no se sabe si 8 alcanzó.
+
+A la venta: Progol 2362 hasta hoy viernes a las 21:00 y Media Semana 825 hasta el martes 8 a las 13:00. Pesos: sin cambio. Sin regla nueva.
