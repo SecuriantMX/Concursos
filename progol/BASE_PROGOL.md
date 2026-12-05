@@ -406,3 +406,11 @@ Boleto de $1,080 (2 triples, 3 dobles): 1:L 2:L 3:L 4:LEV 5:V 6:V 7:LEV 8:L 9:L 
 Contra el público: el boleto cubre combinaciones que juntan 0.058% de lo que marca el público, contra 0.059% de probabilidad propia; de los cinco mejores boletos es el menos compartido. Va contra el público en P8 (Venezia; el público prefiere Sassuolo) y P13 (Akhmat; el público prefiere Lokomotiv).
 
 Consumo de los agentes: unos 4.6 millones de tokens.
+
+### 2026-12-05, cierre oficial de Media Semana 824
+
+Combinación oficial (mascarilla del 4-dic): E L V L L E L E L. Coincide con las 9 letras registradas. Hubo 71 quinielas con 9 aciertos, $43,692.67 cada una. El boleto hizo 8 y no cobró.
+
+Ganadores con 9 en Media Semana: 36 en el 822, 53 en el 823 y 71 en el 824. Con tantos 9, hacer 8 no alcanza; un boleto solo cobra si acierta los 9.
+
+Progol 2362: ningún partido terminado a las 07:45. Pesos: sin cambio.

@@ -1,6 +1,6 @@
 {
- "corte": "2026-12-04 07:50 CDMX",
- "nota": "Los 9 partidos con marcador a 90 minutos. M1 a M7 vienen de UNA sola fuente (quinielaganadora.com); son liga o ida de semifinal, sin tiempo extra. M8 y M9, de copa, confirmados en ESPN con los minutos de los goles. Falta cotejar la combinacion oficial y los premios: la mascarilla del 4-dic aun no estaba publicada a las 07:47 CDMX y la del 3-dic no trae el concurso 824.",
+ "corte": "2026-12-05 07:50 CDMX",
+ "nota": "Concurso cerrado. Las 9 letras registradas coinciden con la combinacion oficial (mascarilla del 4-dic).",
  "partidos": {
   "M2": {
    "marcador": "2-1",
@@ -59,5 +59,24 @@
    "fecha": "2026-12-04",
    "fuente": "https://quinielaganadora.com/progol-media-semana-824-resultados/"
   }
+ },
+ "oficial": {
+  "combinacion": "E L V L L E L E L",
+  "premios": [
+   [
+    9,
+    71,
+    43692.67
+   ]
+  ],
+  "columnas_premios": [
+   "aciertos",
+   "quinielas ganadoras",
+   "premio por quiniela sencilla"
+  ],
+  "total_premios": 3102179.57,
+  "fuente": "https://loterianacional.gob.mx/Documentos/juegos/Concursosysorteos/Mascarillas/resultados%202026-12-04.pdf",
+  "leido": "2026-12-05 07:47 CDMX",
+  "nota": "El PDF se leyo como texto sin maquetacion; la fila de premios se identifico porque 71 x 43,692.67 = 3,102,179.57, el total de premios del concurso 824."
  }
 }
