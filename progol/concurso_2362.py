@@ -33,6 +33,7 @@ En todos cuenta solo el marcador a 90 minutos.
 PARTIDOS = [
     # P1: Liga MX Apertura 2026 / Semifinal, vuelta. 2026-12-06 20:07. Estadio Akron, Guadalajara (tvazteca.com: https://tvazteca.com/aztecadeportes/liga-mx/cuando-son-las-semifinales-de-vuelta-del-apertura-2026-fechas-y-horarios-del-cruz-azul-vs-toluca-y-chivas-vs-rayados). Lectura: 2026-12-04 18:16-18:18
     #   promedio del comparador (no entra al calculo): 1.94/3.43/3.64 con 11 casas
+    #   referencia del segundo lector: 1.95/3.4/3.6 (Hard Rock Bet en GoldEdge (https://www.goldedge.net/odds/football/mexi)
     #   fila descartada: BetMGM: terna identica a otra casa
     #   fila descartada: BetVictor: terna identica a otra casa
     #   fuente: https://www.betexplorer.com/football/mexico/liga-mx/guadalajara-chivas-monterrey/lnuBRO7c/
@@ -56,6 +57,7 @@ PARTIDOS = [
          ]),
     # P2: Liga MX Apertura 2026 / Semifinal, vuelta. 2026-12-05 21:00. Estadio Banorte, Ciudad de Mexico (tvazteca.com y ESPN; una linea de la nota de tvazteca lo llama por su nombre anterior, Estadio Azteca). Lectura: 2026-12-04 18:16-18:18
     #   promedio del comparador (no entra al calculo): 1.46/4.48/5.59 con 16 casas
+    #   referencia del segundo lector: 1.42/4.5/6 (Hard Rock Bet en GoldEdge (https://www.goldedge.net/odds/football/mexi)
     #   fila descartada: Betway: terna identica a otra casa
     #   fila descartada: 888sport: terna identica a otra casa
     #   fuente: https://www.betexplorer.com/football/mexico/liga-mx/cruz-azul-toluca/nJ6g9shT/
@@ -79,6 +81,7 @@ PARTIDOS = [
          ]),
     # P3: LaLiga 2026-27 / Jornada 15 (betexplorer '15. Round'). 2026-12-05 11:30. Estadio de la Ceramica, Villarreal (JSON-LD de la ficha betexplorer). Lectura: 2026-12-04 18:16-18:17
     #   promedio del comparador (no entra al calculo): 1.88/4.06/3.5 con 15 casas
+    #   referencia del segundo lector: 1.86/4.2/3.74 (Marathonbet via oddsrun.com https://oddsrun.com/match/football/es/3822)
     #   fila descartada: BetMGM (US): terna identica a otra casa
     #   fuente: https://pinnradar.com/pinnacle-odds/soccer/la-liga
     #   fuente: https://www.betexplorer.com/football/spain/laliga/villarreal-real-sociedad/IVYXSRYF/
@@ -102,6 +105,7 @@ PARTIDOS = [
          ]),
     # P4: LaLiga 2026-27 / Jornada 15 (betexplorer '15. Round'). 2026-12-06 11:30. Coliseum, Getafe (JSON-LD de la ficha betexplorer). Lectura: 2026-12-04 18:16-18:17
     #   promedio del comparador (no entra al calculo): 2.45/2.88/3.17 con 15 casas
+    #   referencia del segundo lector: 2.48/3.16/3.38 (1xBet via oddsrun.com https://oddsrun.com/match/football/es/38223/1213)
     #   fila descartada: BetMGM (US): terna identica a otra casa
     #   fila descartada: Betway: terna identica a otra casa
     #   fuente: https://pinnradar.com/pinnacle-odds/soccer/la-liga
@@ -125,6 +129,7 @@ PARTIDOS = [
          ]),
     # P5: Premier League 2026-27 / Jornada 14 (14. Round segun betexplorer fixtures). 2026-12-05 06:30. No confirmada en una fuente leida en esta sesion (Chelsea es local). Lectura: 2026-12-04 18:17
     #   promedio del comparador (no entra al calculo): 3.31/3.78/2.02 con 12 casas
+    #   referencia del segundo lector: 3.48/3.82/2.07 (Pinnacle segun steamwatch.io (comparador que el lector no uso), https:)
     #   fuente: https://pinnradar.com/pinnacle-odds/soccer/premier-league
     #   fuente: https://www.betexplorer.com/football/england/premier-league/chelsea-liverpool/YwsJMXZR/
     dict(id='P5', local='Chelsea', visita='Liverpool', tipo='club', neutral=False,
@@ -148,6 +153,7 @@ PARTIDOS = [
          ]),
     # P6: Premier League 2026-27 / Jornada 14 (14. Round segun betexplorer fixtures). 2026-12-05 14:00. Brentford Community Stadium (Gtech Community Stadium), Londres, segun snippets de squawka.com, elofoot.com y sportbotai.com. Lectura: 2026-12-04 18:18
     #   promedio del comparador (no entra al calculo): 3.26/3.84/2.03 con 12 casas
+    #   referencia del segundo lector: 3.33/3.94/2.1 (Pinnacle segun steamwatch.io (comparador que el lector no uso), https:)
     #   fila descartada: 888sport: terna identica a otra casa
     #   fuente: https://pinnradar.com/pinnacle-odds/soccer/premier-league
     #   fuente: https://www.betexplorer.com/football/england/premier-league/brentford-manchester-city/0QrBOg5F/
@@ -171,7 +177,9 @@ PARTIDOS = [
          ]),
     # P7: Serie A 2026-27 (Italia) / Jornada 14 (betexplorer: '14. Round'). 2026-12-06 05:30. . Lectura: 2026-12-04 18:17
     #   promedio del comparador (no entra al calculo): 2.23/3.09/3.39 con 15 casas
-    #   fila descartada: Betano (Betano.co.uk): terna identica a otra casa
+    #   referencia del segundo lector: 2.25/3.1/3.6 (Betfair Sportsbook en oddsforge.co.uk (el lector no uso esta casa ni e)
+    #   fila descartada: BetVictor: el segundo lector la vio distinta en oddsforge (P7 2.10/3.12/3.10, P8 2.00/3.50/2.80); se quita por contradiccion
+    #   fila descartada: Betano (Betano.co.uk): el segundo lector la vio distinta en oddsforge (P7 2.10/3.12/3.10, P8 2.00/3.50/2.80); se quita por contradiccion
     #   fila descartada: BetMGM (BetMGM.us): terna identica a otra casa
     #   fuente: https://www.betexplorer.com/football/italy/serie-a/genoa-torino/hfAwFRWP/
     #   fuente: https://www.steamwatch.io/match/388c70bbc3bc49af4a2245b4caebd730
@@ -188,13 +196,14 @@ PARTIDOS = [
              [2.25, 3.1, 3.5, 'Betfred'],
              [2.2, 3, 3.5, 'Paddy Power'],
              [2.28, 3.15, 3.5, '10bet'],
-             [2.2, 3.13, 3.3, 'BetVictor'],
              [2.25, 3, 3.5, 'FanDuel'],
              [2.13, 3.15, 3.4, 'Stake.com'],
          ]),
     # P8: Serie A 2026-27 (Italia) - confirmado Serie A, no Serie B / Jornada 14 (betexplorer: '14. Round'). 2026-12-07 11:30. . Lectura: 2026-12-04 18:17
     #   promedio del comparador (no entra al calculo): 2.16/3.43/3.17 con 15 casas
-    #   fila descartada: Betano (Betano.co.uk): terna identica a otra casa
+    #   referencia del segundo lector: 2.2/3.4/3.4 (Betfair Sportsbook en oddsforge.co.uk (el lector no uso esta casa ni e)
+    #   fila descartada: BetVictor: el segundo lector la vio distinta en oddsforge (P7 2.10/3.12/3.10, P8 2.00/3.50/2.80); se quita por contradiccion
+    #   fila descartada: Betano (Betano.co.uk): el segundo lector la vio distinta en oddsforge (P7 2.10/3.12/3.10, P8 2.00/3.50/2.80); se quita por contradiccion
     #   fuente: https://www.betexplorer.com/football/italy/serie-a/venezia-sassuolo/YkqkMrvg/
     #   fuente: https://www.steamwatch.io/match/b179b898dfd55412a2e75dfe42752adc
     dict(id='P8', local='Venezia', visita='Sassuolo', tipo='club', neutral=False,
@@ -210,7 +219,6 @@ PARTIDOS = [
              [2.2, 3.5, 3.2, 'Betfred'],
              [2.1, 3.3, 3.3, 'Paddy Power'],
              [2.24, 3.55, 3.2, '10bet'],
-             [2.15, 3.5, 3.1, 'BetVictor'],
              [2.25, 3.45, 3.2, 'Interwetten'],
              [2.2, 3.4, 3.2, 'bet-at-home'],
              [2.15, 3.6, 3.2, 'Neobet'],
@@ -265,6 +273,7 @@ PARTIDOS = [
          ]),
     # P11: Eredivisie 2026-27 / Jornada 15 (betexplorer: '15. Round'). 2026-12-05 13:00 (sabado). Casa de AZ Alkmaar (nombre del estadio no verificado en esta sesion). Lectura: 2026-12-04 18:16-18:18
     #   promedio del comparador (no entra al calculo): 2.65/3.81/2.33 con 16 casas
+    #   referencia del segundo lector: 2.7/3.9/2.37 (Tonybet via sportytrader.com (comparador que el lector no uso): https:)
     #   fila descartada: BetMGM: terna identica a otra casa
     #   fila descartada: 888sport: terna identica a otra casa
     #   fuente: https://pinnradar.com/pinnacle-odds/soccer
@@ -288,6 +297,7 @@ PARTIDOS = [
          ]),
     # P12: MLS Cup Playoffs 2026 (Audi 2026 MLS Cup Playoffs) / Semifinal de la Conferencia Este, partido unico (betexplorer la llama 'Quarter-finals'). 2026-12-06 11:00 (domingo). Bank of America Stadium, Charlotte. Lectura: 2026-12-04 18:17-18:20
     #   promedio del comparador (no entra al calculo): 2.16/3.84/2.92 con 5 casas
+    #   referencia del segundo lector: 2.14/3.8/2.9 (Roobet via sportytrader.com (comparador que el lector no uso): https:/)
     #   fila descartada: BetMGM: terna identica a otra casa
     #   fila descartada: FanDuel: terna identica a otra casa
     #   fila descartada: Paddy Power: terna identica a otra casa
@@ -311,6 +321,7 @@ PARTIDOS = [
          ]),
     # P13: Liga Premier de Rusia 2026-27 / Jornada 17 (betexplorer: '17. Round'). 2026-12-05 10:45. . Lectura: 2026-12-04 18:17
     #   promedio del comparador (no entra al calculo): 2.18/3.5/3.28 con 2 casas
+    #   referencia del segundo lector: 2.26/3.61/3.39 (1xBet segun sportytrader, 'Full Time Result', texto: 'best odds on Akh)
     #   fuente: https://oddsrun.com/match/football/ru/153/12101870/russia-premier-league/fc-akhmat-grozny-vs-lokomotiv-moscow
     #   fuente: https://www.betexplorer.com/football/russia/premier-league/akhmat-grozny-lokomotiv-moscow/OCBh2u1C/
     dict(id='P13', local='Akhmat', visita='Lokomotiv', tipo='club', neutral=False,
@@ -332,6 +343,7 @@ PARTIDOS = [
          ]),
     # P14: Liga de Primera de Chile 2026 (Campeonato Nacional) / Fecha 30 (ultima fecha). 2026-12-05 15:00. Estadio Municipal de La Cisterna, Santiago. Lectura: 2026-12-04 18:17
     #   promedio del comparador (no entra al calculo): 2.54/3.47/2.44 con 15 casas
+    #   referencia del segundo lector: 2.65/3.74/2.45 (Pinnacle ('Pinnaclesports') en oddsrun (https://oddsrun.com/match/foot)
     #   fila descartada: Betano (UK): terna identica a otra casa
     #   fila descartada: bet-at-home.de: terna identica a otra casa
     #   fuente: https://www.betexplorer.com/football/chile/liga-de-primera/palestino-everton/rR8TacBc/
@@ -351,6 +363,7 @@ PARTIDOS = [
              [2.45, 3.45, 2.4, 'LeoVegas (UK)'],
              [2.6, 3.4, 2.4, 'Midnite'],
              [2.5, 3.35, 2.5, 'Interwetten'],
+             [2.65, 3.74, 2.45, 'Pinnacle'],
          ]),
 ]
 

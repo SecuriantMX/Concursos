@@ -390,3 +390,19 @@ Estimadores en los 9: modelo 0.943 y mercado 0.941 de log-loss (diferencia -0.00
 Pendiente: combinación oficial y premios. La mascarilla del 4-dic no estaba publicada a las 07:47 y la del 3-dic no trae el 824. Media Semana solo paga al mayor número de aciertos; sin el dato oficial no se sabe si 8 alcanzó.
 
 A la venta: Progol 2362 hasta hoy viernes a las 21:00 y Media Semana 825 hasta el martes 8 a las 13:00. Pesos: sin cambio. Sin regla nueva.
+
+### 2026-12-04, boleto del Progol 2362 (modo completo)
+
+El usuario mandó la captura de la boleta a las 18:12; venta hasta hoy a las 21:00.
+
+Oficial (mascarilla del 30-nov, imagen "Quiniela de la semana" e imagen de porcentajes): concurso 2362, sencilla $15, bolsa garantizada 5 millones, juegos del 5 al 7 de diciembre. La lista coincide con la captura en los 14 partidos. Porcentajes del público leídos de la imagen oficial ("acumulados al martes 1-dic"; cada fila suma 100). La fuente oficial solo dice "EVERTON" en el 14; que sea el de Viña del Mar se deduce del rival y lo confirman las casas y ESPN.
+
+Momios: una fila por casa, leídos entre las 18:16 y las 18:20; entre 11 y 14 casas válidas por partido. El segundo lector confirmó local, horario y competencia en los 14. Correcciones: en P7 y P8 se quitaron BetVictor y Betano porque otra fuente (oddsforge) les daba otro precio; en P14 se agregó Pinnacle (2.65/3.74/2.45), que encontró el segundo lector. En P5 a P8 y P14 el segundo lector no pudo releer la vista británica de betexplorer (Firecrawl sin créditos) y dejó "dudoso"; Pinnacle sí quedó confirmado en todos.
+
+xG (footystats): entra en P1, P2, P12 y P14. En P2 el Poisson da 46% a Cruz Azul y el mercado 65%: Toluca ganó la ida 2-1 y Cruz Azul está obligado a ganar, algo que el xG de la temporada no ve y el mercado sí. La mezcla deja 61%. El boleto es el mismo con o sin Poisson.
+
+Boleto de $1,080 (2 triples, 3 dobles): 1:L 2:L 3:L 4:LEV 5:V 6:V 7:LEV 8:L 9:L 10:V 11:LV 12:LV 13:L 14:LV. P(14) = 0.059%, P(10 o más) = 29.9%, aciertos esperados 8.61.
+
+Contra el público: el boleto cubre combinaciones que juntan 0.058% de lo que marca el público, contra 0.059% de probabilidad propia; de los cinco mejores boletos es el menos compartido. Va contra el público en P8 (Venezia; el público prefiere Sassuolo) y P13 (Akhmat; el público prefiere Lokomotiv).
+
+Consumo de los agentes: unos 4.6 millones de tokens.
