@@ -1,0 +1,602 @@
+{
+ "progol": {
+  "recomendado": {
+   "picks": [
+    "L",
+    "L",
+    "L",
+    "LEV",
+    "V",
+    "V",
+    "LEV",
+    "L",
+    "L",
+    "V",
+    "LV",
+    "LV",
+    "L",
+    "LV"
+   ],
+   "dobles": 3,
+   "triples": 2,
+   "combinaciones": 72,
+   "costo": 1080,
+   "p_todos": 0.0005921402757187656,
+   "p_n_menos_1": 0.006370361066644706,
+   "p_n_menos_2": 0.030941173377918456,
+   "p_10_o_mas": 0.2993502047921522,
+   "esperados": 8.610066051850199
+  }
+ },
+ "revancha": {},
+ "partidos": [
+  {
+   "id": "P1",
+   "local": "Guadalajara",
+   "visita": "Monterrey",
+   "p": [
+    0.4734337992364638,
+    0.26576092422871245,
+    0.26080527653482377
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.48370675072861324,
+     0.2665892330089323,
+     0.24970401626245445
+    ],
+    "elo": null,
+    "poisson": [
+     0.43234199326786577,
+     0.26244768910783317,
+     0.305210317624301
+    ]
+   },
+   "pesos": {
+    "mercado": 0.8,
+    "poisson": 0.2
+   },
+   "det": {
+    "margen": 0.08135109660755173,
+    "casas": 12,
+    "lambdas": [
+     1.645,
+     1.355
+    ]
+   },
+   "publico": [
+    64.63,
+    20.74,
+    14.63
+   ],
+   "publico_real": true,
+   "entropia": 0.9618493787056559
+  },
+  {
+   "id": "P2",
+   "local": "Cruz Azul",
+   "visita": "Toluca",
+   "p": [
+    0.6097707812443943,
+    0.20537244959844858,
+    0.1848567691571571
+   ],
+   "ic": 0.0951859078058209,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.6478451443667227,
+     0.19701170995700712,
+     0.1551431456762702
+    ],
+    "elo": null,
+    "poisson": [
+     0.4574733287550809,
+     0.23881540816421432,
+     0.30371126308070473
+    ]
+   },
+   "pesos": {
+    "mercado": 0.8,
+    "poisson": 0.2
+   },
+   "det": {
+    "margen": 0.07772255595301797,
+    "casas": 12,
+    "lambdas": [
+     1.92,
+     1.545
+    ]
+   },
+   "publico": [
+    63.35,
+    20.89,
+    15.76
+   ],
+   "publico_real": true,
+   "entropia": 0.8545300857102939
+  },
+  {
+   "id": "P3",
+   "local": "Villarreal",
+   "visita": "R. Sociedad",
+   "p": [
+    0.5099071865629197,
+    0.22610298306959675,
+    0.26398983036748364
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.5099071865629197,
+     0.22610298306959675,
+     0.26398983036748364
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.05845135678668341,
+    "casas": 13,
+    "xg_fuera": "muestra de 6 partidos, minimo 8"
+   },
+   "publico": [
+    61.22,
+    19.11,
+    19.67
+   ],
+   "publico_real": true,
+   "entropia": 0.938630883198871
+  },
+  {
+   "id": "P4",
+   "local": "Getafe",
+   "visita": "Valencia",
+   "p": [
+    0.3844780555457487,
+    0.3232602259761498,
+    0.29226171847810156
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.3844780555457487,
+     0.3232602259761498,
+     0.29226171847810156
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.060772601765713995,
+    "casas": 12,
+    "xg_fuera": "muestra de 6 partidos, minimo 8"
+   },
+   "publico": [
+    30.89,
+    32.46,
+    36.65
+   ],
+   "publico_real": true,
+   "entropia": 0.9940542952531746
+  },
+  {
+   "id": "P5",
+   "local": "Chelsea",
+   "visita": "Liverpool",
+   "p": [
+    0.28269779738299244,
+    0.24631864184922692,
+    0.47098356076778064
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.28269779738299244,
+     0.24631864184922692,
+     0.47098356076778064
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.05842785814928843,
+    "casas": 14,
+    "xg_fuera": "muestra de 6 partidos, minimo 8"
+   },
+   "publico": [
+    25.89,
+    21.99,
+    52.12
+   ],
+   "publico_real": true,
+   "entropia": 0.9620288710584992
+  },
+  {
+   "id": "P6",
+   "local": "Brentford",
+   "visita": "Man. City",
+   "p": [
+    0.2900700381589386,
+    0.24039776327994883,
+    0.46953219856111256
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.2900700381589386,
+     0.24039776327994883,
+     0.46953219856111256
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.0545419327818299,
+    "casas": 13,
+    "xg_fuera": "muestra de 6 partidos, minimo 8"
+   },
+   "publico": [
+    18.34,
+    15.74,
+    65.92
+   ],
+   "publico_real": true,
+   "entropia": 0.9618067225365293
+  },
+  {
+   "id": "P7",
+   "local": "Genova",
+   "visita": "Torino",
+   "p": [
+    0.42698201429287136,
+    0.30297985469847827,
+    0.2700381310086504
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.42698201429287136,
+     0.30297985469847827,
+     0.2700381310086504
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.06343847074398688,
+    "casas": 12,
+    "xg_fuera": "muestra de 6 partidos, minimo 8"
+   },
+   "publico": [
+    59.9,
+    25.14,
+    14.96
+   ],
+   "publico_real": true,
+   "entropia": 0.981860580531886
+  },
+  {
+   "id": "P8",
+   "local": "Venezia",
+   "visita": "Sassuolo",
+   "p": [
+    0.437425528243099,
+    0.2702103129844447,
+    0.29236415877245636
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.437425528243099,
+     0.2702103129844447,
+     0.29236415877245636
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.06208586074916536,
+    "casas": 13,
+    "xg_fuera": "muestra de 6 partidos, minimo 8"
+   },
+   "publico": [
+    30.77,
+    27.41,
+    41.82
+   ],
+   "publico_real": true,
+   "entropia": 0.9783306493306331
+  },
+  {
+   "id": "P9",
+   "local": "Estrasburgo",
+   "visita": "Lorient",
+   "p": [
+    0.46638931378131593,
+    0.2750683671533117,
+    0.25854231906537256
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.46638931378131593,
+     0.2750683671533117,
+     0.25854231906537256
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.06733529867465747,
+    "casas": 11,
+    "xg_fuera": "muestra de 5 partidos, minimo 8"
+   },
+   "publico": [
+    54.09,
+    23.84,
+    22.07
+   ],
+   "publico_real": true,
+   "entropia": 0.965309531258197
+  },
+  {
+   "id": "P10",
+   "local": "Sparta",
+   "visita": "Nijmegen",
+   "p": [
+    0.28699238413819744,
+    0.23112143166955398,
+    0.48188618419224855
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.28699238413819744,
+     0.23112143166955398,
+     0.48188618419224855
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.07355305941898065,
+    "casas": 11,
+    "xg_fuera": "muestra de 6 partidos, minimo 8"
+   },
+   "publico": [
+    41.26,
+    27.95,
+    30.79
+   ],
+   "publico_real": true,
+   "entropia": 0.9544783560005238
+  },
+  {
+   "id": "P11",
+   "local": "AZ Alkmaar",
+   "visita": "PSV",
+   "p": [
+    0.35472630519484966,
+    0.24149012130944655,
+    0.4037835734957038
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.35472630519484966,
+     0.24149012130944655,
+     0.4037835734957038
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.06624395658649719,
+    "casas": 12,
+    "xg_fuera": "muestra de 6 partidos, minimo 8"
+   },
+   "publico": [
+    23.11,
+    18.92,
+    57.97
+   ],
+   "publico_real": true,
+   "entropia": 0.9802939209088655
+  },
+  {
+   "id": "P12",
+   "local": "Charlotte",
+   "visita": "Cincinnati",
+   "p": [
+    0.437298338691543,
+    0.24460498543555925,
+    0.3180966758728978
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.440536932119711,
+     0.24231273081909102,
+     0.31715033706119794
+    ],
+    "elo": null,
+    "poisson": [
+     0.4243439649788707,
+     0.2537740039014322,
+     0.3218820311196971
+    ]
+   },
+   "pesos": {
+    "mercado": 0.8,
+    "poisson": 0.2
+   },
+   "det": {
+    "margen": 0.0700327949653738,
+    "casas": 11,
+    "lambdas": [
+     1.715,
+     1.475
+    ]
+   },
+   "publico": [
+    59.37,
+    19.37,
+    21.26
+   ],
+   "publico_real": true,
+   "entropia": 0.9743979689586535
+  },
+  {
+   "id": "P13",
+   "local": "Akhmat",
+   "visita": "Lokomotiv",
+   "p": [
+    0.4357497754201018,
+    0.2733022019903348,
+    0.2909480225895635
+   ],
+   "ic": 0.03,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.4357497754201018,
+     0.2733022019903348,
+     0.2909480225895635
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.07456993325298751,
+    "casas": 12,
+    "xg_fuera": "muestra de 7 partidos, minimo 8"
+   },
+   "publico": [
+    26.7,
+    30.1,
+    43.2
+   ],
+   "publico_real": true,
+   "entropia": 0.9791448940374137
+  },
+  {
+   "id": "P14",
+   "local": "Palestino",
+   "visita": "Everton (Chile)",
+   "p": [
+    0.3748830532907271,
+    0.25891716941423193,
+    0.36619977729504105
+   ],
+   "ic": 0.03259513339415182,
+   "conf": "alta",
+   "comp": {
+    "mercado": [
+     0.3623093953039454,
+     0.2584527740433528,
+     0.3792378306527018
+    ],
+    "elo": null,
+    "poisson": [
+     0.42517768523785354,
+     0.2607747508977484,
+     0.31404756386439814
+    ]
+   },
+   "pesos": {
+    "mercado": 0.8,
+    "poisson": 0.2
+   },
+   "det": {
+    "margen": 0.09518703295231852,
+    "casas": 12,
+    "lambdas": [
+     1.65,
+     1.395
+    ]
+   },
+   "publico": [
+    40.08,
+    24.24,
+    35.68
+   ],
+   "publico_real": true,
+   "entropia": 0.9881100677059655
+  }
+ ],
+ "partidos_rev": [],
+ "solo_mercado": {
+  "picks": [
+   "L",
+   "L",
+   "L",
+   "LEV",
+   "V",
+   "V",
+   "LEV",
+   "L",
+   "L",
+   "V",
+   "LV",
+   "LV",
+   "L",
+   "LV"
+  ],
+  "dobles": 3,
+  "triples": 2,
+  "combinaciones": 72,
+  "costo": 1080,
+  "p_todos": 0.0006451192886175316,
+  "p_n_menos_1": 0.006846073408058753,
+  "p_n_menos_2": 0.03277181136575105,
+  "p_10_o_mas": 0.30999845242265006,
+  "esperados": 8.661170016452024
+ },
+ "sensibilidad_p14": [
+  0.00025906466293866445,
+  0.0012709465754879243
+ ]
+}
