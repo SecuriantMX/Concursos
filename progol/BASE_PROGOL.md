@@ -414,3 +414,13 @@ Combinación oficial (mascarilla del 4-dic): E L V L L E L E L. Coincide con las
 Ganadores con 9 en Media Semana: 36 en el 822, 53 en el 823 y 71 en el 824. Con tantos 9, hacer 8 no alcanza; un boleto solo cobra si acierta los 9.
 
 Progol 2362: ningún partido terminado a las 07:45. Pesos: sin cambio.
+
+### 2026-12-06, Progol 2362 a mitad de fin de semana
+
+Van 10 de 14 partidos (quinielaganadora, cotejado con el marcador de ESPN del 5-dic; P7 solo con quinielaganadora, P13 solo con ESPN porque quinielaganadora no lo traía). El boleto lleva 6 de 10; con las probabilidades del boleto se esperaban 5.94 en esos 10. Fallos: P5 (Chelsea 3-0 Liverpool, puse V), P6 (Brentford 1-1 City, puse V), P9 (Estrasburgo 0-2 Lorient, puse L) y P13 (Akhmat 2-2 Lokomotiv, puse L).
+
+En quinielaganadora el renglón 8 decía "Juventus 2-1 Sassuolo". La boleta dice Venezia–Sassuolo y ese partido se juega el lunes 7-dic, así que no se registró nada en P8.
+
+Modelo contra mercado en estos 10: −0.0096 ± 0.0067 de log-loss (el mercado solo, un poco mejor). Acumulado: final 0.998 en 86 partidos, mercado 0.999 en 84. Pesos: sin cambio (Elo con mercado: 17 partidos de 60).
+
+Pendientes: P1, P4 y P12 hoy; P8 el lunes.

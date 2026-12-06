@@ -1,0 +1,74 @@
+{
+ "corte": "2026-12-06 07:55 CDMX",
+ "nota": "Parcial. Faltan P1, P4 y P12 (6-dic) y P8 Venezia-Sassuolo (lunes 7-dic). En quinielaganadora el renglon 8 decia 'Juventus 2-1 Sassuolo', que no es el partido de la boleta; no se registra. P13 no aparecia en quinielaganadora; se tomo de ESPN. P7 con una sola fuente.",
+ "partidos": {
+  "P2": {
+   "marcador": "2-0",
+   "res": "L",
+   "fecha": "2026-12-05",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261205"
+  },
+  "P3": {
+   "marcador": "3-1",
+   "res": "L",
+   "fecha": "2026-12-05",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261205"
+  },
+  "P5": {
+   "marcador": "3-0",
+   "res": "L",
+   "fecha": "2026-12-05",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261205"
+  },
+  "P6": {
+   "marcador": "1-1",
+   "res": "E",
+   "fecha": "2026-12-05",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261205"
+  },
+  "P7": {
+   "marcador": "2-2",
+   "res": "E",
+   "fecha": "2026-12-06",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/"
+  },
+  "P9": {
+   "marcador": "0-2",
+   "res": "V",
+   "fecha": "2026-12-05",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261205"
+  },
+  "P10": {
+   "marcador": "0-3",
+   "res": "V",
+   "fecha": "2026-12-05",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261205"
+  },
+  "P11": {
+   "marcador": "1-2",
+   "res": "V",
+   "fecha": "2026-12-05",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261205"
+  },
+  "P13": {
+   "marcador": "2-2",
+   "res": "E",
+   "fecha": "2026-12-05",
+   "fuente": "https://www.espn.com/soccer/scoreboard/_/date/20261205"
+  },
+  "P14": {
+   "marcador": "0-3",
+   "res": "V",
+   "fecha": "2026-12-05",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261205"
+  }
+ }
+}
