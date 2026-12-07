@@ -424,3 +424,13 @@ En quinielaganadora el renglón 8 decía "Juventus 2-1 Sassuolo". La boleta dice
 Modelo contra mercado en estos 10: −0.0096 ± 0.0067 de log-loss (el mercado solo, un poco mejor). Acumulado: final 0.998 en 86 partidos, mercado 0.999 en 84. Pesos: sin cambio (Elo con mercado: 17 partidos de 60).
 
 Pendientes: P1, P4 y P12 hoy; P8 el lunes.
+
+### 2026-12-07, Progol 2362 con 13 de 14
+
+Domingo (quinielaganadora y marcador de ESPN del 6-dic, coinciden): P1 Guadalajara 1-1 Monterrey (E), P4 Getafe 0-3 Valencia (V), P12 Charlotte 3-1 Cincinnati (L, decidido en 90 minutos). ESPN confirma también P7 Génova 2-2 Torino.
+
+El boleto lleva 8 de 13; con sus probabilidades se esperaban 8.17 en esos 13. Fallos: P1 (puse L), P5, P6, P9 y P13. Cuatro empates en 13 partidos (P1, P6, P7, P13); el boleto solo cubría el empate en los triples (P4 y P7).
+
+quinielaganadora sigue mostrando "Juventus 2-1 Sassuolo" en el renglón 8, pero ESPN del 6-dic da Juventus 4-0 Udinese. Ese renglón está mal en esa página; P8 (Venezia–Sassuolo) se juega hoy lunes a las 11:30 CDMX.
+
+Modelo contra mercado en 13: −0.0082 ± 0.0051 de log-loss (mercado solo, ligeramente mejor; menos de dos errores estándar). Acumulado: final 1.002 en 89, mercado 1.004 en 87. Pesos: sin cambio (Elo con mercado: 17 de 60).

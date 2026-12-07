@@ -1,6 +1,6 @@
 {
- "corte": "2026-12-06 07:55 CDMX",
- "nota": "Parcial. Faltan P1, P4 y P12 (6-dic) y P8 Venezia-Sassuolo (lunes 7-dic). En quinielaganadora el renglon 8 decia 'Juventus 2-1 Sassuolo', que no es el partido de la boleta; no se registra. P13 no aparecia en quinielaganadora; se tomo de ESPN. P7 con una sola fuente.",
+ "corte": "2026-12-07 07:50 CDMX",
+ "nota": "Parcial. Falta P8 Venezia-Sassuolo (lunes 7-dic, 11:30 CDMX). En quinielaganadora el renglon 8 sigue diciendo 'Juventus 2-1 Sassuolo'; ESPN del 6-dic muestra Juventus 4-0 Udinese, asi que ese renglon no corresponde a la boleta y no se registra. P13 se tomo de ESPN (quinielaganadora no lo trae). P12 (playoff a partido unico) se decidio en 90 minutos: los cuatro goles en ESPN son antes del 90+4.",
  "partidos": {
   "P2": {
    "marcador": "2-0",
@@ -34,7 +34,8 @@
    "marcador": "2-2",
    "res": "E",
    "fecha": "2026-12-06",
-   "fuente": "https://quinielaganadora.com/progol-2362-resultados/"
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261206"
   },
   "P9": {
    "marcador": "0-2",
@@ -69,6 +70,27 @@
    "fecha": "2026-12-05",
    "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
    "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261205"
+  },
+  "P1": {
+   "marcador": "1-1",
+   "res": "E",
+   "fecha": "2026-12-06",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261206"
+  },
+  "P4": {
+   "marcador": "0-3",
+   "res": "V",
+   "fecha": "2026-12-06",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261206"
+  },
+  "P12": {
+   "marcador": "3-1",
+   "res": "L",
+   "fecha": "2026-12-06",
+   "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
+   "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261206"
   }
  }
 }
