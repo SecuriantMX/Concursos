@@ -434,3 +434,15 @@ El boleto lleva 8 de 13; con sus probabilidades se esperaban 8.17 en esos 13. Fa
 quinielaganadora sigue mostrando "Juventus 2-1 Sassuolo" en el renglón 8, pero ESPN del 6-dic da Juventus 4-0 Udinese. Ese renglón está mal en esa página; P8 (Venezia–Sassuolo) se juega hoy lunes a las 11:30 CDMX.
 
 Modelo contra mercado en 13: −0.0082 ± 0.0051 de log-loss (mercado solo, ligeramente mejor; menos de dos errores estándar). Acumulado: final 1.002 en 89, mercado 1.004 en 87. Pesos: sin cambio (Elo con mercado: 17 de 60).
+
+### 2026-12-08, cierre oficial de Progol 2362
+
+P8 Venezia 2-1 Sassuolo (L, ESPN Serie A del 7-dic). Combinación oficial (mascarilla del 7-dic): E L L V L E E L V V V L E V; coincide con las 14 letras registradas. Premios: 1 quiniela con 14 ($5,000,000, la bolsa garantizada), 13 con 13 ($102,284.86), 137 con 12 ($8,492.62), 1,207 con 11 ($963.95), 6,454 con 10 ($206.02). Revancha: 94 con 7, $34,972.71.
+
+El boleto hizo 9 de 14 (esperados 8.61) y no cobró; el último premio pedía 10. Fallos: P1 (L, salió E), P5 (V, salió L), P6 (V, salió E), P9 (L, salió V) y P13 (L, salió E). Tres de los cinco fallos fueron empates en partidos jugados como sencillos.
+
+Modelo contra mercado en los 14: −0.0076 ± 0.0048 de log-loss (el mercado solo un poco mejor, sin llegar a dos errores estándar). Acumulado: final 1.000 en 90 partidos, mercado 1.002 en 88. Pesos: sin cambio (Elo con mercado: 17 de 60).
+
+quinielaganadora tuvo mal el renglón 8 todo el fin de semana ("Juventus 2-1 Sassuolo"). Primera vez que se ve; queda como nota, no como regla.
+
+Siguiente: Progol 2363 a la venta del 7 al 11-dic (hasta 21:00), partidos del 12 y 13-dic, bolsa garantizada de 5 millones.

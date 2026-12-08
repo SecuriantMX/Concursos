@@ -1,6 +1,6 @@
 {
- "corte": "2026-12-07 07:50 CDMX",
- "nota": "Parcial. Falta P8 Venezia-Sassuolo (lunes 7-dic, 11:30 CDMX). En quinielaganadora el renglon 8 sigue diciendo 'Juventus 2-1 Sassuolo'; ESPN del 6-dic muestra Juventus 4-0 Udinese, asi que ese renglon no corresponde a la boleta y no se registra. P13 se tomo de ESPN (quinielaganadora no lo trae). P12 (playoff a partido unico) se decidio en 90 minutos: los cuatro goles en ESPN son antes del 90+4.",
+ "corte": "2026-12-08 07:50 CDMX",
+ "nota": "Concurso cerrado. Las 14 letras registradas coinciden con la combinacion oficial (mascarilla del 7-dic). quinielaganadora mostro en el renglon 8 'Juventus 2-1 Sassuolo', que no era el partido de la boleta; P8 se tomo de ESPN y coincide con la letra oficial. P13 se tomo de ESPN.",
  "partidos": {
   "P2": {
    "marcador": "2-0",
@@ -91,6 +91,61 @@
    "fecha": "2026-12-06",
    "fuente": "https://quinielaganadora.com/progol-2362-resultados/",
    "fuente2": "https://www.espn.com/soccer/scoreboard/_/date/20261206"
+  },
+  "P8": {
+   "marcador": "2-1",
+   "res": "L",
+   "fecha": "2026-12-07",
+   "fuente": "https://www.espn.com/soccer/scoreboard/_/league/ita.1/date/20261207",
+   "fuente2": "https://loterianacional.gob.mx/Documentos/juegos/Concursosysorteos/Mascarillas/resultados%202026-12-07.pdf"
   }
+ },
+ "oficial": {
+  "combinacion_progol": "E L L V L E E L V V V L E V",
+  "combinacion_revancha": "V V E E L L V",
+  "premios_progol": [
+   [
+    14,
+    1,
+    5000000.0
+   ],
+   [
+    13,
+    13,
+    102284.86
+   ],
+   [
+    12,
+    137,
+    8492.62
+   ],
+   [
+    11,
+    1207,
+    963.95
+   ],
+   [
+    10,
+    6454,
+    206.02
+   ]
+  ],
+  "premios_revancha": [
+   [
+    7,
+    94,
+    34972.71
+   ]
+  ],
+  "columnas_premios": [
+   "aciertos",
+   "quinielas ganadoras",
+   "premio por quiniela sencilla"
+  ],
+  "total_progol": 9986332.85,
+  "bolsa_siguiente_progol": 5000000,
+  "fuente": "https://loterianacional.gob.mx/Documentos/juegos/Concursosysorteos/Mascarillas/resultados%202026-12-07.pdf",
+  "leido": "2026-12-08 07:47 CDMX",
+  "nota": "PDF leido como texto sin maquetacion. Filas de premios: 1+13+137+1,207+6,454 = 7,812 quinielas y la suma de ganadores por premio da exactamente $9,986,332.85, el total publicado. El primer lugar es la bolsa garantizada de $5,000,000 (un ganador, Guanajuato). Revancha: 94 x 34,972.71 = 3,287,434.74."
  }
 }
