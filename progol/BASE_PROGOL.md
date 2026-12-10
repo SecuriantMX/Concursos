@@ -446,3 +446,24 @@ Modelo contra mercado en los 14: −0.0076 ± 0.0048 de log-loss (el mercado sol
 quinielaganadora tuvo mal el renglón 8 todo el fin de semana ("Juventus 2-1 Sassuolo"). Primera vez que se ve; queda como nota, no como regla.
 
 Siguiente: Progol 2363 a la venta del 7 al 11-dic (hasta 21:00), partidos del 12 y 13-dic, bolsa garantizada de 5 millones.
+
+### 2026-12-10, Progol 2363 y motor cuantitativo
+
+Pedido del usuario: aplicar el master prompt solo a Progol, con tope de 10%. Quedó en `cuant.py`, `pruebas_cuant.py` (21 pruebas), `experimentos.py`, `matriz.py` (828 registros), `MASTER_PLAN.md` y `REPORTE_CUANTITATIVO.md`.
+
+Lo que dijo la validación walk-forward con los 90 partidos:
+- Ningún calibrador mejora fuera de muestra. Temperatura: +0.003 de log-loss, sin significancia. Los otros siete empeoran entre 0.04 y 0.17.
+- El conformal LAC cubre lo prometido: 92% contra 90% y 78% contra 80%, en 60 partidos.
+- Los cinco métodos para quitar el margen quedan a milésimas de Shin. Se sigue con Shin.
+- Elegir el peso mercado/público con la muestra da PBO de 70%. Se mantienen los pesos fijos.
+- Los aciertos de los boletos jugados no se apartan de lo esperado con partidos independientes (χ² p 0.80).
+
+Lista del 2363 confirmada con la captura de la app. La imagen oficial "Quiniela de la semana" no se pudo leer como texto. Momios: promedio de betexplorer por partido, una fila, leídos el 10-dic por la tarde. P11 (final del Clausura argentino, sede neutral) se tomó de Betano vía lapaginamillonaria. No hubo xG, Elo ni porcentajes del público, así que el estimado es el mercado.
+
+Concurso muy parejo: ningún resultado pasa de 47.3%.
+
+Boleto ($1,080, 3 dobles y 2 triples): 1:L 2:LEV 3:V 4:V 5:V 6:LV 7:V 8:L 9:LEV 10:L 11:L 12:L 13:LV 14:LV. P(14) = 0.024% exacta, confirmada con 10^7 simulaciones. P(≥10) = 21%. Aciertos esperados: 8.15.
+
+El valor esperado con premios históricos no se reporta como dato. El premio es pari-mutuel y baja cuando ganan los favoritos.
+
+Siguiente: resultados del 12 y 13-dic.

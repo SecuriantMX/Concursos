@@ -1,0 +1,784 @@
+{
+ "progol": {
+  "recomendado": {
+   "picks": [
+    "L",
+    "LEV",
+    "V",
+    "V",
+    "V",
+    "LV",
+    "V",
+    "L",
+    "LEV",
+    "L",
+    "L",
+    "L",
+    "LV",
+    "LV"
+   ],
+   "dobles": 3,
+   "triples": 2,
+   "combinaciones": 72,
+   "costo": 1080,
+   "p_todos": 0.00023880915105183552,
+   "p_n_menos_1": 0.0030077327603757753,
+   "p_n_menos_2": 0.017133641694135848
+  }
+ },
+ "partidos": [
+  {
+   "id": "P1",
+   "local": "Guadalajara",
+   "visita": "Cruz Azul",
+   "p": [
+    0.4435756321367925,
+    0.2893288284972004,
+    0.26709553936600716
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.4435756321367925,
+     0.2893288284972004,
+     0.26709553936600716
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.07183864053888556,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 2,
+   "margen": 0.07183864053888556,
+   "momio_justo": [
+    2.254406977188535,
+    3.4562750113567624,
+    3.743978661619193
+   ],
+   "entropia": 1.0720058489222526,
+   "fuente": "https://www.betexplorer.com/football/mexico/liga-mx/guadalajara-chivas-cruz-azul/fBf70i1D/"
+  },
+  {
+   "id": "P2",
+   "local": "Levante",
+   "visita": "Alavés",
+   "p": [
+    0.3584072696662326,
+    0.27886685464049465,
+    0.36272587569327286
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.3584072696662326,
+     0.27886685464049465,
+     0.36272587569327286
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.06424471910230434,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 4,
+   "margen": 0.06424471910230434,
+   "momio_justo": [
+    2.7901219775236474,
+    3.585940685884541,
+    2.756902848711066
+   ],
+   "entropia": 1.0917183931076808,
+   "fuente": "https://www.betexplorer.com/football/spain/laliga/levante-alaves/0ffsKi7r/"
+  },
+  {
+   "id": "P3",
+   "local": "Dep. Coruña",
+   "visita": "Athletic Bilbao",
+   "p": [
+    0.28509064602511736,
+    0.27621070439789225,
+    0.43869864957699045
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.28509064602511736,
+     0.27621070439789225,
+     0.43869864957699045
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.06156553003372589,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 4,
+   "margen": 0.06156553003372589,
+   "momio_justo": [
+    3.5076562978916432,
+    3.6204244950603406,
+    2.2794690637052044
+   ],
+   "entropia": 1.0746067306673115,
+   "fuente": "https://www.betexplorer.com/football/spain/laliga/dep-a-coruna-ath-bilbao/SOQJJNe2/"
+  },
+  {
+   "id": "P4",
+   "local": "Fulham",
+   "visita": "Brentford",
+   "p": [
+    0.30898390687274,
+    0.2717197474495961,
+    0.4192963456776639
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.30898390687274,
+     0.2717197474495961,
+     0.4192963456776639
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.054411217889447805,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 16,
+   "margen": 0.054411217889447805,
+   "momio_justo": [
+    3.2364145114258847,
+    3.6802625108633285,
+    2.384948045239476
+   ],
+   "entropia": 1.0813805080885852,
+   "fuente": "https://www.betexplorer.com/football/england/premier-league/fulham-brentford/0pkBTumC/"
+  },
+  {
+   "id": "P5",
+   "local": "Sunderland",
+   "visita": "Nottingham Forest",
+   "p": [
+    0.26184916457950075,
+    0.30347355713281693,
+    0.4346772782876823
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.26184916457950075,
+     0.30347355713281693,
+     0.4346772782876823
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.05541847184413062,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 15,
+   "margen": 0.05541847184413062,
+   "momio_justo": [
+    3.81899251657298,
+    3.2951800132040643,
+    2.300557332877589
+   ],
+   "entropia": 1.0749066931018296,
+   "fuente": "https://www.betexplorer.com/football/england/premier-league/sunderland-nottingham/jHSjtJWH/"
+  },
+  {
+   "id": "P6",
+   "local": "Lecce",
+   "visita": "Sassuolo",
+   "p": [
+    0.37057910584237713,
+    0.2718331475519944,
+    0.3575877466056285
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.37057910584237713,
+     0.2718331475519944,
+     0.3575877466056285
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.05406224903028134,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 8,
+   "margen": 0.05406224903028134,
+   "momio_justo": [
+    2.6984791755241107,
+    3.678727222951082,
+    2.7965164060916954
+   ],
+   "entropia": 1.089684521474966,
+   "fuente": "https://www.betexplorer.com/football/italy/serie-a/lecce-sassuolo/nH19Eixp/"
+  },
+  {
+   "id": "P7",
+   "local": "Lazio",
+   "visita": "Roma",
+   "p": [
+    0.2644805988619966,
+    0.26292435485457233,
+    0.4725950462834312
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.2644805988619966,
+     0.26292435485457233,
+     0.4725950462834312
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.054413023101421265,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 8,
+   "margen": 0.054413023101421265,
+   "momio_justo": [
+    3.780995673417203,
+    3.8033753113252518,
+    2.115976474709526
+   ],
+   "entropia": 1.057211325243448,
+   "fuente": "https://www.betexplorer.com/football/italy/serie-a/lazio-as-roma/GUvxXahB/"
+  },
+  {
+   "id": "P8",
+   "local": "Napoli",
+   "visita": "Milan",
+   "p": [
+    0.42444919670439113,
+    0.2753452472630009,
+    0.30020555603260807
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.42444919670439113,
+     0.2753452472630009,
+     0.30020555603260807
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.05617091398887153,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 8,
+   "margen": 0.05617091398887153,
+   "momio_justo": [
+    2.3559945636943986,
+    3.631804107534975,
+    3.3310509412803166
+   ],
+   "entropia": 1.0800918327371436,
+   "fuente": "https://www.betexplorer.com/football/italy/serie-a/napoli-ac-milan/fs5HCV6d/"
+  },
+  {
+   "id": "P9",
+   "local": "Lorient",
+   "visita": "Lille",
+   "p": [
+    0.3154446348006074,
+    0.29969763219554274,
+    0.38485773300384996
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.3154446348006074,
+     0.29969763219554274,
+     0.38485773300384996
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.057777797709876566,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 16,
+   "margen": 0.057777797709876566,
+   "momio_justo": [
+    3.170128414553952,
+    3.336696365180267,
+    2.5983627565305967
+   ],
+   "entropia": 1.0925747755173125,
+   "fuente": "https://www.betexplorer.com/football/france/ligue-1/lorient-lille/Ig9SDlEN/"
+  },
+  {
+   "id": "P10",
+   "local": "Lyon",
+   "visita": "Marsella",
+   "p": [
+    0.44017460786051704,
+    0.26200407594184205,
+    0.2978213161976409
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.44017460786051704,
+     0.26200407594184205,
+     0.2978213161976409
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.05739723410801645,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 16,
+   "margen": 0.05739723410801645,
+   "momio_justo": [
+    2.2718257303857947,
+    3.816734516076664,
+    3.357718019540205
+   ],
+   "entropia": 1.0728666752889153,
+   "fuente": "https://www.betexplorer.com/football/france/ligue-1/lyon-marseille/n9ab8Syo/"
+  },
+  {
+   "id": "P11",
+   "local": "River Plate",
+   "visita": "Rosario Central",
+   "p": [
+    0.4645861379512934,
+    0.29197941866633975,
+    0.24343444338236686
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.4645861379512934,
+     0.29197941866633975,
+     0.24343444338236686
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.06346277278562251,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 1,
+   "margen": 0.06346277278562251,
+   "momio_justo": [
+    2.1524533736838243,
+    3.424898934889492,
+    4.107882130834223
+   ],
+   "entropia": 1.0595536384661262,
+   "fuente": "https://lapaginamillonaria.com/apuestas/pronosticos/ponzio-quiere-hacer-historia-cuanto-paga-la-victoria-de-river-ante-rosario-central-en-la-final-del-torneo-clausura"
+  },
+  {
+   "id": "P12",
+   "local": "Casa Pia",
+   "visita": "Nacional",
+   "p": [
+    0.42215502843830455,
+    0.29127385583774934,
+    0.2865711157239462
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.42215502843830455,
+     0.29127385583774934,
+     0.2865711157239462
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.06271939045289199,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 10,
+   "margen": 0.06271939045289199,
+   "momio_justo": [
+    2.3687980306650407,
+    3.4331951871335757,
+    3.4895352152772414
+   ],
+   "entropia": 1.081490534383676,
+   "fuente": "https://www.betexplorer.com/football/portugal/liga-portugal/casa-pia-nacional/IHoDArxq/"
+  },
+  {
+   "id": "P13",
+   "local": "PAOK",
+   "visita": "Panathinaikos",
+   "p": [
+    0.3280848989233701,
+    0.27018475970013667,
+    0.40173034137649327
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.3280848989233701,
+     0.27018475970013667,
+     0.40173034137649327
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.0836422739241276,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 3,
+   "margen": 0.0836422739241276,
+   "momio_justo": [
+    3.0479915512160383,
+    3.7011710102000035,
+    2.4892319474142504
+   ],
+   "entropia": 1.085589793863069,
+   "fuente": "https://www.betexplorer.com/football/greece/super-league/paok-panathinaikos/Sfc18RVP/"
+  },
+  {
+   "id": "P14",
+   "local": "Beveren",
+   "visita": "Cercle Brugge",
+   "p": [
+    0.39639076539444507,
+    0.26834380180570566,
+    0.3352654327998494
+   ],
+   "ic": 0.05,
+   "conf": "media",
+   "comp": {
+    "mercado": [
+     0.39639076539444507,
+     0.26834380180570566,
+     0.3352654327998494
+    ],
+    "elo": null,
+    "poisson": null
+   },
+   "pesos": {
+    "mercado": 1.0
+   },
+   "det": {
+    "margen": 0.07319834799024272,
+    "casas": 1
+   },
+   "estado": "Market efficient",
+   "casas_promedio": 15,
+   "margen": 0.07319834799024272,
+   "momio_justo": [
+    2.522763109793712,
+    3.7265626903655855,
+    2.9827113151775224
+   ],
+   "entropia": 1.086193712045651,
+   "fuente": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/sk-beveren-cercle-brugge/AeG5jbVN/"
+  }
+ ],
+ "exacto": [
+  0.0,
+  0.0,
+  0.0001062403444782024,
+  0.0016142444824151386,
+  0.010801943053930169,
+  0.042157589215811815,
+  0.10717838258512019,
+  0.18767503356439397,
+  0.23296214764194537,
+  0.20726636984667826,
+  0.13157883537443638,
+  0.058279030285227046,
+  0.017133641694135848,
+  0.0030077327603757753,
+  0.00023880915105183552
+ ],
+ "montecarlo": {
+  "simple": {
+   "n": 10000000,
+   "p14": 0.0002398,
+   "mcse_p14": 4.896350640630224e-06,
+   "p10mas": 0.21050439999999998,
+   "media": 8.1505644,
+   "se_media": 0.0005298418595630813
+  },
+  "antitetico": {
+   "n": 10000000,
+   "p14": 0.0002408,
+   "mcse_p14": 3.4694525170406927e-06,
+   "p10mas": 0.21040625000000002,
+   "media": 8.15016665,
+   "se_media": 0.00020518561163682838
+  },
+  "sobol": {
+   "n": 1048576,
+   "p14": 0.000225067138671875,
+   "mcse_p14": 1.4648974060972737e-05,
+   "p10mas": 0.20995044708251953,
+   "media": 8.149843215942383,
+   "se_media": 0.0016359782799795653
+  }
+ },
+ "importancia_p14": [
+  0.0002443190619686228,
+  4.310394096591147e-06,
+  0.000285,
+  3.774388689582711e-05,
+  0.00023880915105183552
+ ],
+ "sensibilidad_p14": [
+  6.506097949637887e-05,
+  0.000768463811719767
+ ],
+ "predictiva_temperatura": [
+  4.699788716545034e-39,
+  1.2835367929007315e-21,
+  8.843738194698745e-05,
+  0.0013415913168670027,
+  0.009046806094996264,
+  0.035948572477904416,
+  0.09410613811265857,
+  0.171746710848706,
+  0.2250712585136512,
+  0.2142716446770691,
+  0.1476063242262238,
+  0.07197963779018011,
+  0.023649634123846592,
+  0.004711844511482253,
+  0.0004313999244680287
+ ],
+ "conformal": {
+  "0.1": [
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LE",
+   "LEV",
+   "LEV",
+   "LEV"
+  ],
+  "0.2": [
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LEV",
+   "LE",
+   "LEV",
+   "LEV",
+   "LEV"
+  ],
+  "0.33": [
+   "LE",
+   "LV",
+   "LV",
+   "LV",
+   "EV",
+   "LV",
+   "V",
+   "LV",
+   "LEV",
+   "LV",
+   "LE",
+   "LEV",
+   "LV",
+   "LV"
+  ]
+ },
+ "copula": {
+  "0.0": {
+   "p14": 0.000241,
+   "p10mas": 0.21099400000000001,
+   "p_menos_de_8": 0.349486
+  },
+  "0.05": {
+   "p14": 0.001104,
+   "p10mas": 0.24719899999999997,
+   "p_menos_de_8": 0.3706320000000001
+  },
+  "0.1": {
+   "p14": 0.002973,
+   "p10mas": 0.274854,
+   "p_menos_de_8": 0.38646699999999995
+  },
+  "0.2": {
+   "p14": 0.010537,
+   "p10mas": 0.31530500000000006,
+   "p_menos_de_8": 0.407803
+  }
+ },
+ "economia": {
+  "premios_historicos": {
+   "14": [
+    9028361.25,
+    4475409.37,
+    5000000.0
+   ],
+   "13": [
+    87208.87,
+    1436803.2,
+    71372.94,
+    102284.86
+   ],
+   "12": [
+    5285.38,
+    48353.95,
+    9050.91,
+    8492.62
+   ],
+   "11": [
+    613.22,
+    5069.35,
+    1158.65,
+    963.95
+   ],
+   "10": [
+    123.41,
+    825.74,
+    224.44,
+    206.02
+   ]
+  },
+  "combinaciones_esperadas": [
+   0.044180299874160875,
+   0.4334872072885253,
+   1.9697705194598472,
+   5.49402656941646,
+   10.507762967297008,
+   14.577437458394535,
+   15.126896314382428,
+   11.927185875755022,
+   7.180315589107908,
+   3.2842308640132267,
+   1.123445198089605,
+   0.27868748218400874,
+   0.047390302889315936,
+   0.004944542696898625,
+   0.00023880915105183552
+  ],
+  "escenario_solo_10_12_min": {
+   "pago_esperado": 560.0168688062487,
+   "costo": 1080,
+   "rendimiento": -0.4814658622164364,
+   "p_cobrar": 0.21023804926522688
+  },
+  "escenario_min": {
+   "pago_esperado": 1981.6921302985627,
+   "costo": 1080,
+   "rendimiento": 0.8349001206468174,
+   "p_cobrar": 0.21023804926522688
+  },
+  "escenario_promedio": {
+   "pago_esperado": 5346.131048948948,
+   "costo": 1080,
+   "rendimiento": 3.950121341619396,
+   "p_cobrar": 0.21023804926522688
+  },
+  "kelly": 0.0,
+  "nota_kelly": "0 por regla: el valor esperado depende del premio pari-mutuel, que no esta validado",
+  "var95": 1080.0,
+  "cvar95": 1080.0,
+  "ruina_papel": [
+   0.94425,
+   412.9399999999987,
+   0.9647574695717382
+  ]
+ },
+ "nota": "final = mercado en todos los partidos: no hubo xG ni Elo en este concurso"
+}

@@ -285,3 +285,9 @@ if __name__ == "__main__":
         if nombre.startswith("prueba_"):
             f()
             print("ok ", nombre)
+
+    import pruebas_cuant  # motor cuantitativo: tambien entra en la auditoria diaria
+    for nombre, f in sorted(vars(pruebas_cuant).items()):
+        if nombre.startswith("prueba_"):
+            f()
+            print("ok ", "cuant." + nombre)
