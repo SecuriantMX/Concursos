@@ -39,7 +39,7 @@ PARTIDOS = [
     dict(id='P4', local='Fulham', visita='Brentford', tipo='club', neutral=False, casas=16,
          fuente=BX + "england/premier-league/fulham-brentford/0pkBTumC/",
          momios=[[3.06, 3.46, 2.28, 'betexplorer promedio (16 casas)']]),
-    # P5: Premier League. 12-dic 09:00 CDMX
+    # P5: Premier League. 13-dic 08:00 CDMX (corregido el 13-dic: la página del partido dice 13-dic 15:00 UTC+1; la fila sin hora del listado no era del sábado)
     dict(id='P5', local='Sunderland', visita='Nottingham Forest', tipo='club', neutral=False, casas=15,
          fuente=BX + "england/premier-league/sunderland-nottingham/jHSjtJWH/",
          momios=[[3.58, 3.11, 2.20, 'betexplorer promedio (15 casas)']]),

@@ -467,3 +467,22 @@ Boleto ($1,080, 3 dobles y 2 triples): 1:L 2:LEV 3:V 4:V 5:V 6:LV 7:V 8:L 9:LEV 
 El valor esperado con premios históricos no se reporta como dato. El premio es pari-mutuel y baja cuando ganan los favoritos.
 
 Siguiente: resultados del 12 y 13-dic.
+
+### 2026-12-13, Progol 2363 a mitad de fin de semana
+
+Resultados, corte 07:50 CDMX:
+- P2: Levante 3-3 Alavés (E).
+- P4: Fulham 0-2 Brentford (V).
+- P6: Lecce 0-1 Sassuolo (V).
+- P14: Beveren 3-0 Cercle Brugge (L).
+- P11: River 0-0 Rosario Central (E). Fue 0-0 en 90 y en 120 minutos y River ganó 4-2 en penales; en Progol cuenta el empate. Fuentes: ligaprofesional.ar y AP.
+
+Los primeros cuatro salen de las páginas de resultados de betexplorer.
+
+P7 Lazio–Roma: NO ENCONTRADO; todavía no aparecía en betexplorer.
+
+Boleto: 4 de 5 jugados. Falló P11: puse L y salió E, en una final a partido único.
+
+Modelo contra mercado: idénticos, porque en este concurso el estimado es el mercado.
+
+Corrección: P5 Sunderland–Nottingham se juega el 13-dic, no el 12. La fila del listado venía sin hora y supuse que era la del renglón anterior; la página del partido dice 13-dic. También se agregaron a `salida_2363.json` las llaves que espera `auditoria.py` (revancha vacía, público marcado como no encontrado). El boleto no cambia.

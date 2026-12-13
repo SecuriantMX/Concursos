@@ -1,0 +1,38 @@
+{
+ "corte": "2026-12-13 07:50 CDMX",
+ "nota": "Parcial. P5 se juega el 13-dic (no el 12 como decía el comentario del concurso). P7 Lazio-Roma ya debió terminar pero betexplorer aún no lo listaba: NO ENCONTRADO. Pendientes: P1, P3, P5, P7, P8, P9, P10, P12, P13.",
+ "partidos": {
+  "P2": {
+   "marcador": "3-3",
+   "res": "E",
+   "fecha": "2026-12-12",
+   "fuente": "https://www.betexplorer.com/football/spain/laliga/results/"
+  },
+  "P4": {
+   "marcador": "0-2",
+   "res": "V",
+   "fecha": "2026-12-12",
+   "fuente": "https://www.betexplorer.com/football/england/premier-league/results/"
+  },
+  "P6": {
+   "marcador": "0-1",
+   "res": "V",
+   "fecha": "2026-12-12",
+   "fuente": "https://www.betexplorer.com/football/italy/serie-a/results/"
+  },
+  "P11": {
+   "marcador": "0-0",
+   "res": "E",
+   "fecha": "2026-12-12",
+   "fuente": "https://ligaprofesional.ar/notas/primera/2026/12/12/rosario-central-river-la-gran-final",
+   "fuente2": "https://apnews.com/article/argentina-torneo-final-river-plate-rosario-central-33020e6d7363bf5c1b0f5d4faf6722bd",
+   "nota": "0-0 en 90 y en 120 minutos; River ganó 4-2 en penales. En Progol cuenta el 0-0: empate."
+  },
+  "P14": {
+   "marcador": "3-0",
+   "res": "L",
+   "fecha": "2026-12-12",
+   "fuente": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/results/"
+  }
+ }
+}

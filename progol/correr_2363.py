@@ -50,7 +50,7 @@ if __name__ == "__main__":
         print(f"{p['id']:4}{(p['local'] + ' - ' + p['visita'])[:29]:30}{f[0]*100:6.1f}{f[1]*100:6.1f}{f[2]*100:6.1f}"
               f"  {mg*100:5.1f}%  {e['ic']*100:2.0f}  {justo[0]:5.2f} {justo[1]:5.2f} {justo[2]:5.2f}   {estado}")
         filas.append(dict(id=p["id"], local=p["local"], visita=p["visita"], p=f.tolist(), ic=e["ic"], conf=e["conf"],
-                          comp=e["comp"], pesos=e["pesos"], det=e["det"], estado=estado, casas_promedio=p["casas"],
+                          comp=e["comp"], pesos=e["pesos"], det=e["det"], estado=estado, casas_promedio=p["casas"], publico=[100 / 3] * 3, publico_real=False,
                           margen=mg, momio_justo=justo.tolist(), entropia=float(Q.entropia(f)), fuente=p["fuente"]))
     P = [f["p"] for f in filas]
     ids = [f["id"][1:] for f in filas]
@@ -136,7 +136,7 @@ if __name__ == "__main__":
           f" P(quedarse sin para el boleto) {ruina[0]*100:.0f}%, caida maxima mediana {ruina[2]*100:.0f}%")
     ve = {"escenario_solo_10_12_min": ve_chicos, "escenario_min": ve_min, "escenario_promedio": ve_prom}
     f_kelly = 0.0
-    salida = {"progol": {"recomendado": r}, "partidos": filas, "exacto": d.tolist(), "montecarlo": mc,
+    salida = {"progol": {"recomendado": r}, "revancha": {}, "partidos_rev": [], "partidos": filas, "exacto": d.tolist(), "montecarlo": mc,
               "importancia_p14": list(is_), "sensibilidad_p14": [lo, hi], "predictiva_temperatura": pred.tolist(),
               "conformal": {str(k): v for k, v in conj.items()}, "copula": {str(k): v for k, v in cop.items()},
               "economia": {"premios_historicos": hist, "combinaciones_esperadas": e.tolist(), **ve, "kelly": f_kelly,

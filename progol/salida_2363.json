@@ -26,6 +26,8 @@
    "p_n_menos_2": 0.017133641694135848
   }
  },
+ "revancha": {},
+ "partidos_rev": [],
  "partidos": [
   {
    "id": "P1",
@@ -56,6 +58,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 2,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.07183864053888556,
    "momio_justo": [
     2.254406977188535,
@@ -94,6 +102,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 4,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.06424471910230434,
    "momio_justo": [
     2.7901219775236474,
@@ -132,6 +146,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 4,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.06156553003372589,
    "momio_justo": [
     3.5076562978916432,
@@ -170,6 +190,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 16,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.054411217889447805,
    "momio_justo": [
     3.2364145114258847,
@@ -208,6 +234,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 15,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.05541847184413062,
    "momio_justo": [
     3.81899251657298,
@@ -246,6 +278,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 8,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.05406224903028134,
    "momio_justo": [
     2.6984791755241107,
@@ -284,6 +322,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 8,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.054413023101421265,
    "momio_justo": [
     3.780995673417203,
@@ -322,6 +366,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 8,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.05617091398887153,
    "momio_justo": [
     2.3559945636943986,
@@ -360,6 +410,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 16,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.057777797709876566,
    "momio_justo": [
     3.170128414553952,
@@ -398,6 +454,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 16,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.05739723410801645,
    "momio_justo": [
     2.2718257303857947,
@@ -436,6 +498,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 1,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.06346277278562251,
    "momio_justo": [
     2.1524533736838243,
@@ -474,6 +542,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 10,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.06271939045289199,
    "momio_justo": [
     2.3687980306650407,
@@ -512,6 +586,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 3,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.0836422739241276,
    "momio_justo": [
     3.0479915512160383,
@@ -550,6 +630,12 @@
    },
    "estado": "Market efficient",
    "casas_promedio": 15,
+   "publico": [
+    33.333333333333336,
+    33.333333333333336,
+    33.333333333333336
+   ],
+   "publico_real": false,
    "margen": 0.07319834799024272,
    "momio_justo": [
     2.522763109793712,
