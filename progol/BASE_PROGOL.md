@@ -486,3 +486,30 @@ Boleto: 4 de 5 jugados. Falló P11: puse L y salió E, en una final a partido ú
 Modelo contra mercado: idénticos, porque en este concurso el estimado es el mercado.
 
 Corrección: P5 Sunderland–Nottingham se juega el 13-dic, no el 12. La fila del listado venía sin hora y supuse que era la del renglón anterior; la página del partido dice 13-dic. También se agregaron a `salida_2363.json` las llaves que espera `auditoria.py` (revancha vacía, público marcado como no encontrado). El boleto no cambia.
+
+### 2026-12-14, Progol 2363 cerrado en cancha
+
+Resultados del domingo, corte 07:55 CDMX, de la página de resultados por día de betexplorer (13-dic):
+- P3: Coruña 1-1 Athletic (E).
+- P5: Sunderland 2-2 Nottingham (E).
+- P7: Lazio 2-1 Roma (L).
+- P8: Napoli 1-1 Milan (E).
+- P9: Lorient 2-0 Lille (L).
+- P10: Lyon 1-2 Marsella (V).
+- P12: Casa Pia 0-1 Nacional (V).
+- P13: PAOK 1-2 Panathinaikos (V).
+- P1: Chivas 1-0 Cruz Azul a 90 minutos (L). Hubo alargue 1-1 y Cruz Azul ganó 5-4 en penales. Betexplorer pone de titular "2:2 AfP", que no cuadra con nada. Sus parciales (0:0, 1:0, 1:1, 4:5) sí coinciden con la crónica minuto a minuto de TUDN (goles al 50, 93 y 107), y son los que uso.
+
+Combinación en cancha: L E E V E V L E L V E V V L.
+
+Fuente oficial: NO ENCONTRADO. El PDF de resultados del 14-dic no respondió a las 07:55. Queda pendiente cotejar la combinación y los premios.
+
+Boleto: 7 de 14, sin premio (el mínimo es 10). Fallaron P3, P5, P8 y P11, donde salió empate sin tenerlo cubierto, además de P7, P10 y P12.
+
+Modelo contra mercado: idénticos (Brier 0.689, log-loss 1.126), los dos peores que el azar (0.667, 1.099). El favorito del mercado acertó 4 de 14.
+
+Qué falló: hubo 5 empates en 14 (36%). La tasa histórica de la base es 24.6%. Solo P2, que iba con triple, tenía el empate cubierto. Lo anoto como observación de un concurso, no como regla.
+
+En el acumulado, el final lleva log-loss 1.017 en 104 partidos y el mercado 1.019 en 102. Los pesos no cambian: auditoria.py marca 17 de 60.
+
+Nota de entorno: el contenedor nuevo no traía scipy. Lo instalé con pip para que `pruebas.py` cargue `cuant.py`; pasan 30 de 30.
