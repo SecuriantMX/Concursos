@@ -513,3 +513,27 @@ Qué falló: hubo 5 empates en 14 (36%). La tasa histórica de la base es 24.6%.
 En el acumulado, el final lleva log-loss 1.017 en 104 partidos y el mercado 1.019 en 102. Los pesos no cambian: auditoria.py marca 17 de 60.
 
 Nota de entorno: el contenedor nuevo no traía scipy. Lo instalé con pip para que `pruebas.py` cargue `cuant.py`; pasan 30 de 30.
+
+### 2026-12-15, Progol 2363 cotejado con la fuente oficial
+
+Leí el PDF de resultados del 14-dic de Lotería Nacional a las 07:46 CDMX.
+
+La combinación oficial, L E E V E V L E L V E V V L, coincide en los 14 partidos con la registrada en cancha. Esto incluye P1 (Chivas 1-0 a 90 minutos) y P11 (0-0 con penales), que eran los dos casos con alargue.
+
+Premios Progol:
+
+| Aciertos | Quinielas | Premio por quiniela |
+|---|---|---|
+| 14 | sin ganador | — |
+| 13 | 1 | $1,260,751.20 |
+| 12 | 30 | $36,771.91 |
+| 11 | 368 | $2,997.71 |
+| 10 | 2,200 | $573.05 |
+
+Las cifras cuadran con los totales del PDF: 2,599 ganadores y $4,727,775.78.
+
+Revancha: L V V E V L L, con 2,364 ganadores de 7 a $1,338.48. No se jugó.
+
+La bolsa garantizada del siguiente concurso es de 7.9 millones.
+
+El boleto se queda en 7 de 14, sin premio. No cambia nada del modelo ni de los pesos (17 de 60).

@@ -1,6 +1,6 @@
 {
   "corte": "2026-12-14 07:55 CDMX",
-  "nota": "Completo, 14 de 14 a 90 minutos (13 de ellos con betexplorer; P1 y P11 con fuente adicional). Combinación oficial y premios: NO ENCONTRADO el 14-dic 07:55 CDMX (el PDF de resultados del 14-dic no respondió).",
+  "nota": "Completo y cotejado con la fuente oficial el 15-dic: 14 de 14 coinciden.",
   "partidos": {
     "P1": {
       "marcador": "1-0",
@@ -90,5 +90,53 @@
       "fecha": "2026-12-12",
       "fuente": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/results/"
     }
+  },
+  "oficial": {
+    "combinacion_progol": "L E E V E V L E L V E V V L",
+    "combinacion_revancha": "L V V E V L L",
+    "premios_progol": [
+      [
+        14,
+        0,
+        null
+      ],
+      [
+        13,
+        1,
+        1260751.2
+      ],
+      [
+        12,
+        30,
+        36771.91
+      ],
+      [
+        11,
+        368,
+        2997.71
+      ],
+      [
+        10,
+        2200,
+        573.05
+      ]
+    ],
+    "premios_revancha": [
+      [
+        7,
+        2364,
+        1338.48
+      ]
+    ],
+    "columnas_premios": [
+      "aciertos",
+      "quinielas ganadoras",
+      "premio por quiniela sencilla"
+    ],
+    "total_progol": 4727775.78,
+    "bolsa_siguiente_progol": 7900000,
+    "fuente": "https://loterianacional.gob.mx/Documentos/juegos/Concursosysorteos/Mascarillas/resultados%202026-12-14.pdf",
+    "leido": "2026-12-15 07:46 CDMX",
+    "nota": "PDF leído como texto sin maquetación. Las filas se identificaron porque los ganadores suman 2,599 y ganadores por premio dan exactamente $4,727,775.78, los totales que trae el PDF. Sin ganador de 14. Revancha: 2,364 x $1,338.48 = $3,164,166.72. La combinación oficial coincide con la registrada en cancha."
   }
 }
