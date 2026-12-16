@@ -9,6 +9,7 @@ umbrales conformales, pesos) se ajusta solo con concursos anteriores al que se e
 que se guardaron antes de cada concurso; no se usa ningun dato posterior al cierre de venta.
 """
 import csv
+import glob
 import importlib
 import json
 
@@ -16,9 +17,23 @@ import numpy as np
 
 import cuant as Q
 
-ORDEN = ["2359", "ms822", "2360", "ms823", "2361", "ms824", "2362"]
 LETRA = "LEV"
 MIN_ENTRENO = 25  # partidos minimos de concursos previos para ajustar un calibrador o un umbral
+
+
+def orden_de_juego():
+    """Concursos con resultados guardados, del primero al último por la fecha de su primer partido.
+    Antes era una lista escrita a mano y dejó de cargar cuando la auditoría agregó el 2363 a historial.csv."""
+    orden = []
+    for ruta in glob.glob("resultados_*.json"):
+        fechas = [p["fecha"] for p in json.load(open(ruta))["partidos"].values() if p.get("fecha")]
+        if not fechas:
+            raise ValueError(f"{ruta} no trae fecha en ningún partido y sin fecha no se puede ordenar")
+        orden.append((min(fechas), ruta[len("resultados_"):-len(".json")]))
+    return [n for _, n in sorted(orden)]
+
+
+ORDEN = orden_de_juego()
 
 
 def cargar():
@@ -249,7 +264,7 @@ def exp_conformal(datos):
 def exp_boletos(datos):
     por = {(d["concurso"], d["id"]): d["y"] for d in datos}
     obs, med, var, filas = [], [], [], []
-    for n in ORDEN[1:]:  # en 2359 se guardaron cuatro boletos y no consta cual se jugo: queda fuera
+    for n in (x for x in ORDEN if x != "2359"):  # en 2359 se guardaron cuatro boletos y no consta cual se jugo
         s = json.load(open(f"salida_{n}.json"))
         picks = s["progol"]["recomendado"]["picks"]
         c, h = [], []

@@ -23,7 +23,9 @@
    "costo": 1080,
    "p_todos": 0.00023880915105183552,
    "p_n_menos_1": 0.0030077327603757753,
-   "p_n_menos_2": 0.017133641694135848
+   "p_n_menos_2": 0.017133641694135848,
+   "p_10_o_mas": 0.21023804926522688,
+   "esperados": 8.14984621385923
   }
  },
  "revancha": {},
@@ -57,13 +59,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 2,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    42.24,
+    28.96,
+    28.8
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.07183864053888556,
    "momio_justo": [
     2.254406977188535,
@@ -71,7 +72,8 @@
     3.743978661619193
    ],
    "entropia": 1.0720058489222526,
-   "fuente": "https://www.betexplorer.com/football/mexico/liga-mx/guadalajara-chivas-cruz-azul/fBf70i1D/"
+   "fuente": "https://www.betexplorer.com/football/mexico/liga-mx/guadalajara-chivas-cruz-azul/fBf70i1D/",
+   "casas_promedio": 2
   },
   {
    "id": "P2",
@@ -101,13 +103,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 4,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    31.34,
+    24.26,
+    44.4
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.06424471910230434,
    "momio_justo": [
     2.7901219775236474,
@@ -115,7 +116,8 @@
     2.756902848711066
    ],
    "entropia": 1.0917183931076808,
-   "fuente": "https://www.betexplorer.com/football/spain/laliga/levante-alaves/0ffsKi7r/"
+   "fuente": "https://www.betexplorer.com/football/spain/laliga/levante-alaves/0ffsKi7r/",
+   "casas_promedio": 4
   },
   {
    "id": "P3",
@@ -145,13 +147,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 4,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    26.01,
+    22.51,
+    51.48
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.06156553003372589,
    "momio_justo": [
     3.5076562978916432,
@@ -159,7 +160,8 @@
     2.2794690637052044
    ],
    "entropia": 1.0746067306673115,
-   "fuente": "https://www.betexplorer.com/football/spain/laliga/dep-a-coruna-ath-bilbao/SOQJJNe2/"
+   "fuente": "https://www.betexplorer.com/football/spain/laliga/dep-a-coruna-ath-bilbao/SOQJJNe2/",
+   "casas_promedio": 4
   },
   {
    "id": "P4",
@@ -189,13 +191,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 16,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    31.27,
+    20.32,
+    48.41
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.054411217889447805,
    "momio_justo": [
     3.2364145114258847,
@@ -203,7 +204,8 @@
     2.384948045239476
    ],
    "entropia": 1.0813805080885852,
-   "fuente": "https://www.betexplorer.com/football/england/premier-league/fulham-brentford/0pkBTumC/"
+   "fuente": "https://www.betexplorer.com/football/england/premier-league/fulham-brentford/0pkBTumC/",
+   "casas_promedio": 16
   },
   {
    "id": "P5",
@@ -233,13 +235,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 15,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    33.92,
+    26.12,
+    39.96
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.05541847184413062,
    "momio_justo": [
     3.81899251657298,
@@ -247,7 +248,8 @@
     2.300557332877589
    ],
    "entropia": 1.0749066931018296,
-   "fuente": "https://www.betexplorer.com/football/england/premier-league/sunderland-nottingham/jHSjtJWH/"
+   "fuente": "https://www.betexplorer.com/football/england/premier-league/sunderland-nottingham/jHSjtJWH/",
+   "casas_promedio": 15
   },
   {
    "id": "P6",
@@ -277,13 +279,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 8,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    51.63,
+    25.63,
+    22.74
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.05406224903028134,
    "momio_justo": [
     2.6984791755241107,
@@ -291,7 +292,8 @@
     2.7965164060916954
    ],
    "entropia": 1.089684521474966,
-   "fuente": "https://www.betexplorer.com/football/italy/serie-a/lecce-sassuolo/nH19Eixp/"
+   "fuente": "https://www.betexplorer.com/football/italy/serie-a/lecce-sassuolo/nH19Eixp/",
+   "casas_promedio": 8
   },
   {
    "id": "P7",
@@ -321,13 +323,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 8,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    39.03,
+    28.69,
+    32.28
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.054413023101421265,
    "momio_justo": [
     3.780995673417203,
@@ -335,7 +336,8 @@
     2.115976474709526
    ],
    "entropia": 1.057211325243448,
-   "fuente": "https://www.betexplorer.com/football/italy/serie-a/lazio-as-roma/GUvxXahB/"
+   "fuente": "https://www.betexplorer.com/football/italy/serie-a/lazio-as-roma/GUvxXahB/",
+   "casas_promedio": 8
   },
   {
    "id": "P8",
@@ -365,13 +367,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 8,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    28.28,
+    21.9,
+    49.82
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.05617091398887153,
    "momio_justo": [
     2.3559945636943986,
@@ -379,7 +380,8 @@
     3.3310509412803166
    ],
    "entropia": 1.0800918327371436,
-   "fuente": "https://www.betexplorer.com/football/italy/serie-a/napoli-ac-milan/fs5HCV6d/"
+   "fuente": "https://www.betexplorer.com/football/italy/serie-a/napoli-ac-milan/fs5HCV6d/",
+   "casas_promedio": 8
   },
   {
    "id": "P9",
@@ -409,13 +411,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 16,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    31.07,
+    24.81,
+    44.12
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.057777797709876566,
    "momio_justo": [
     3.170128414553952,
@@ -423,7 +424,8 @@
     2.5983627565305967
    ],
    "entropia": 1.0925747755173125,
-   "fuente": "https://www.betexplorer.com/football/france/ligue-1/lorient-lille/Ig9SDlEN/"
+   "fuente": "https://www.betexplorer.com/football/france/ligue-1/lorient-lille/Ig9SDlEN/",
+   "casas_promedio": 16
   },
   {
    "id": "P10",
@@ -453,13 +455,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 16,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    48.64,
+    23.3,
+    28.06
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.05739723410801645,
    "momio_justo": [
     2.2718257303857947,
@@ -467,7 +468,8 @@
     3.357718019540205
    ],
    "entropia": 1.0728666752889153,
-   "fuente": "https://www.betexplorer.com/football/france/ligue-1/lyon-marseille/n9ab8Syo/"
+   "fuente": "https://www.betexplorer.com/football/france/ligue-1/lyon-marseille/n9ab8Syo/",
+   "casas_promedio": 16
   },
   {
    "id": "P11",
@@ -497,13 +499,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 1,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    61.28,
+    21.05,
+    17.67
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.06346277278562251,
    "momio_justo": [
     2.1524533736838243,
@@ -511,7 +512,8 @@
     4.107882130834223
    ],
    "entropia": 1.0595536384661262,
-   "fuente": "https://lapaginamillonaria.com/apuestas/pronosticos/ponzio-quiere-hacer-historia-cuanto-paga-la-victoria-de-river-ante-rosario-central-en-la-final-del-torneo-clausura"
+   "fuente": "https://lapaginamillonaria.com/apuestas/pronosticos/ponzio-quiere-hacer-historia-cuanto-paga-la-victoria-de-river-ante-rosario-central-en-la-final-del-torneo-clausura",
+   "casas_promedio": 1
   },
   {
    "id": "P12",
@@ -541,13 +543,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 10,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    38.14,
+    31.1,
+    30.76
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.06271939045289199,
    "momio_justo": [
     2.3687980306650407,
@@ -555,7 +556,8 @@
     3.4895352152772414
    ],
    "entropia": 1.081490534383676,
-   "fuente": "https://www.betexplorer.com/football/portugal/liga-portugal/casa-pia-nacional/IHoDArxq/"
+   "fuente": "https://www.betexplorer.com/football/portugal/liga-portugal/casa-pia-nacional/IHoDArxq/",
+   "casas_promedio": 10
   },
   {
    "id": "P13",
@@ -585,13 +587,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 3,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    33.06,
+    20.58,
+    46.36
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.0836422739241276,
    "momio_justo": [
     3.0479915512160383,
@@ -599,7 +600,8 @@
     2.4892319474142504
    ],
    "entropia": 1.085589793863069,
-   "fuente": "https://www.betexplorer.com/football/greece/super-league/paok-panathinaikos/Sfc18RVP/"
+   "fuente": "https://www.betexplorer.com/football/greece/super-league/paok-panathinaikos/Sfc18RVP/",
+   "casas_promedio": 3
   },
   {
    "id": "P14",
@@ -629,13 +631,12 @@
     "casas": 1
    },
    "estado": "Market efficient",
-   "casas_promedio": 15,
    "publico": [
-    33.333333333333336,
-    33.333333333333336,
-    33.333333333333336
+    36.54,
+    25.13,
+    38.33
    ],
-   "publico_real": false,
+   "publico_real": true,
    "margen": 0.07319834799024272,
    "momio_justo": [
     2.522763109793712,
@@ -643,9 +644,11 @@
     2.9827113151775224
    ],
    "entropia": 1.086193712045651,
-   "fuente": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/sk-beveren-cercle-brugge/AeG5jbVN/"
+   "fuente": "https://www.betexplorer.com/football/belgium/jupiler-pro-league/sk-beveren-cercle-brugge/AeG5jbVN/",
+   "casas_promedio": 15
   }
  ],
+ "solo_mercado": null,
  "exacto": [
   0.0,
   0.0,
@@ -857,7 +860,7 @@
    "p_cobrar": 0.21023804926522688
   },
   "kelly": 0.0,
-  "nota_kelly": "0 por regla: el valor esperado depende del premio pari-mutuel, que no esta validado",
+  "nota_kelly": "0 por regla: el valor esperado depende del premio pari-mutuel, que no está validado",
   "var95": 1080.0,
   "cvar95": 1080.0,
   "ruina_papel": [
@@ -866,5 +869,5 @@
    0.9647574695717382
   ]
  },
- "nota": "final = mercado en todos los partidos: no hubo xG ni Elo en este concurso"
+ "nota": "final = mercado en todos los partidos: no hubo xG con muestra suficiente"
 }

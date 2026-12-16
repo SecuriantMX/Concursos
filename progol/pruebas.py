@@ -280,6 +280,42 @@ def prueba_estimacion():
     assert E.estimar(p, C)["pesos"] == {"mercado": 1.0}
 
 
+def prueba_orden_de_juego():
+    """El orden de los concursos sale de las fechas guardadas y cubre todo el historial. Antes era una lista
+    escrita a mano: cuando la auditoría agregó un concurso a historial.csv, experimentos.cargar dejó de correr."""
+    import csv
+    import experimentos as X
+    antes = os.getcwd()
+    os.chdir(AQUI)
+    try:
+        orden = X.orden_de_juego()
+        filas = [r for r in csv.DictReader(open("historial.csv")) if r["resultado"] in ("L", "E", "V")]
+        assert {r["concurso"] for r in filas} <= set(orden)
+        assert orden[:8] == ["2359", "ms822", "2360", "ms823", "2361", "ms824", "2362", "2363"]
+        primera = [min(p["fecha"] for p in json.load(open(f"resultados_{n}.json"))["partidos"].values() if p.get("fecha")) for n in orden]
+        assert primera == sorted(primera)
+        datos = X.cargar()
+        assert len(datos) == len(filas) and [d["orden"] for d in datos] == sorted(d["orden"] for d in datos)
+    finally:
+        os.chdir(antes)
+
+
+def prueba_premios_historicos():
+    """Los escenarios de premio de un concurso solo usan Progol cerrados antes que él, nunca Media Semana ni posteriores."""
+    import correr
+    antes = os.getcwd()
+    os.chdir(AQUI)
+    try:
+        assert correr.premios_historicos(2359) == {}
+        uno = correr.premios_historicos(2360)
+        assert all(len(v) == 1 for v in uno.values()) and set(uno) <= {10, 11, 12, 13, 14}
+        a, b = correr.premios_historicos(2363), correr.premios_historicos(2364)
+        assert all(len(b[k]) >= len(a.get(k, [])) for k in b) and len(b[10]) == len(a[10]) + 1
+        assert all(x > 0 for v in b.values() for x in v)
+    finally:
+        os.chdir(antes)
+
+
 if __name__ == "__main__":
     for nombre, f in sorted(globals().items()):
         if nombre.startswith("prueba_"):

@@ -537,3 +537,30 @@ Revancha: L V V E V L L, con 2,364 ganadores de 7 a $1,338.48. No se jugó.
 La bolsa garantizada del siguiente concurso es de 7.9 millones.
 
 El boleto se queda en 7 de 14, sin premio. No cambia nada del modelo ni de los pesos (17 de 60).
+
+### 2026-12-15 (18:45), boleto del Progol 2364 (modo completo)
+
+El usuario mandó la captura de la app: bolsa de $7,900,000 y 14 partidos.
+
+Oficial (imagen "Quiniela de la semana", leída a las 18:18): concurso 2364, a la venta del lunes 14 al viernes 18 de diciembre hasta las 21:00, juegos del 19 al 21, sencilla $15. La lista coincide con la captura en los 14 partidos, orden y local. La bolsa de 7.9 millones viene del PDF de resultados del 14-dic. Porcentajes del público: NO ENCONTRADO; a las 18:18 la imagen oficial seguía siendo la del 2363.
+
+Momios: una fila por casa. Betexplorer enseña casas distintas según el país desde el que se consulta, así que se leyó la tabla de cada partido desde Reino Unido, Canadá y Estados Unidos (18:20 a 18:23). A eso se suma el precio vigente de Pinnacle según oddshistory.io, un rastreador con la hora de cada movimiento (18:36 a 18:38), en 11 partidos; para P11, P12 y P14 no está en ese sitio. Quedan entre 17 y 25 casas válidas por partido. Pinnacle mueve el consenso menos de 0.05 puntos en los 11 partidos donde está: las dos lecturas dicen lo mismo.
+
+Fuentes que se contradicen: la tabla de footballnation.eu también trae una columna de Pinnacle, pero no tiene hora de actualización y difiere de oddshistory.io en 9 de 11 partidos. En Roma-Juventus da 1.99/3.55/4.04 contra 1.909/3.63/4.31; la línea de tiempo del rastreador muestra que el precio se movió hacia Roma el 15-dic. Se usa oddshistory.io; footballnation.eu queda anotado en cada partido y no entra al cálculo.
+
+Segundo lector (cuatro agentes, uno por grupo de ligas): los 14 confirmados en local, fecha, hora y estadio contra calendarios oficiales. Dos notas: P4 se movió del sábado 19 al domingo 20 porque Everton juega la EFL Cup el jueves 17 (comunicado de la Premier del 4-nov); en P13 un aviso del Gil Vicente escribe "domingo 19" y el 19 es sábado, vale el calendario de la Liga Portugal. Los horarios coinciden además en betexplorer, en footballnation.eu y, para los 11 partidos que tiene, en oddshistory.io.
+
+xG (footystats): solo LaLiga llega a 8 partidos por lado, así que el Poisson entra en P1, P2 y P3. En P1 da 38/27/35 contra 44/28/27 del mercado y en P2 da 38/27/34 contra 31/26/42; con peso de 20% la mezcla se mueve hasta 1.6 puntos. En P3 coincide con el mercado.
+
+Boleto de $1,080 (2 triples, 3 dobles): 1:L 2:LV 3:L 4:L 5:LV 6:L 7:L 8:LV 9:L 10:V 11:V 12:L 13:LEV 14:LEV. P(14) = 0.038%, P(10 o más) = 25.3%, aciertos esperados 8.38. Ningún favorito llega a 55%. Con el mercado solo, el tercer doble va en P9 (Leipzig-Dortmund) en vez de P2; la diferencia de P(14) entre los dos boletos es de 0.0004 puntos, un empate práctico.
+
+Cambios de base hechos en esta sesión:
+
+- `experimentos.py` tenía el orden de los concursos escrito a mano y dejó de cargar cuando la auditoría del 14-dic agregó el 2363 a `historial.csv`. Ahora el orden sale de la fecha del primer partido en cada `resultados_<n>.json`. Hay una prueba que lo cubre.
+- `correr.py <n>` es el corredor único: lee el formato ligero y el completo, calibra solo con concursos anteriores al que corre y toma los premios de los Progol ya cerrados. Reproduce `salida_2363.json` cifra por cifra.
+- Público del 2363: se leyó de la imagen oficial antes de que la reemplacen (captura ampliada, las 14 filas suman 100.00) y quedó en `concurso_2363.py`. No entró al boleto de ese concurso. En esos 14 partidos el público tuvo log-loss 1.195 contra 1.126 del mercado; acumulado, 1.032 en 67 partidos contra 1.019 del mercado en 102.
+- `REPORTE_CUANTITATIVO.md` regenerado con ocho concursos. Ningún calibrador pasa la validación y los pesos no cambian.
+
+Observación de un solo concurso, no regla: un comparador sin hora de actualización puede traer precios de hace horas aunque nombre a la casa.
+
+Consumo de los agentes: unos 1.4 millones de tokens (6 agentes).
