@@ -581,6 +581,6 @@ Todos salen de la página de resultados por día de betexplorer, leída el 20-di
 
 Boleto: 4 de 8 jugados. Fallaron P1, P6 y P7 (sencillos al local, ganó la visita) y P5 (doble LV, salió empate). Con cuatro fallos el máximo posible ya es 10 de 14.
 
-Modelo contra mercado: log-loss 1.160 contra 1.162, diferencia de +0.002 ± 0.009, o sea nada. Los dos quedaron peor que tirar al azar (1.099) en estos ocho: un solo triunfo local, cinco visitas y dos empates, y el favorito acertó 2 de 8. El Poisson entró en P1 y P2 y le fue mejor que al mercado (1.054), con dos partidos no dice nada.
+Modelo contra mercado: log-loss 1.160 contra 1.162, diferencia de +0.002 ± 0.009, o sea nada. Los dos quedaron peor que tirar al azar (1.099) en estos ocho: un solo triunfo local, cinco visitas y dos empates, y el favorito acertó 2 de 8. El Poisson entró en P1 y P2 y ahí le fue un poco mejor que al mercado (1.054 contra 1.077); con dos partidos no dice nada.
 
 Qué falló: nada del proceso que se pueda señalar todavía; fue una tanda de visitantes contra favoritos locales de 43% a 51%. Queda como observación de un concurso, no como regla. Pesos sin cambio (17 de 60 partidos para revisarlos).
