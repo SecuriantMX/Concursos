@@ -564,3 +564,23 @@ Cambios de base hechos en esta sesión:
 Observación de un solo concurso, no regla: un comparador sin hora de actualización puede traer precios de hace horas aunque nombre a la casa.
 
 Consumo de los agentes: unos 1.4 millones de tokens (6 agentes).
+
+### 2026-12-20, Progol 2364 a mitad de fin de semana
+
+Resultados, corte 07:50 CDMX (8 de 14):
+- P1: Valencia 0-2 Espanyol (V).
+- P2: Osasuna 1-3 Villarreal (V).
+- P5: Milan 1-1 Como (E).
+- P6: Roma 0-3 Juventus (V).
+- P7: Fiorentina 1-3 Bologna (V).
+- P9: RB Leipzig 2-0 Dortmund (L).
+- P13: Alverca 0-1 Gil Vicente (V).
+- P14: Volos 2-2 Levadiakos (E).
+
+Todos salen de la página de resultados por día de betexplorer, leída el 20-dic a las 07:47 CDMX. Cruce con segunda fuente en P1 (Mundo Deportivo), P5 y P6 (RaiNews) y P2 (resumen de jornada en redes, de menor calidad). P7, P9, P13 y P14 quedan con una sola fuente hasta el cotejo oficial.
+
+Boleto: 4 de 8 jugados. Fallaron P1, P6 y P7 (sencillos al local, ganó la visita) y P5 (doble LV, salió empate). Con cuatro fallos el máximo posible ya es 10 de 14.
+
+Modelo contra mercado: log-loss 1.160 contra 1.162, diferencia de +0.002 ± 0.009, o sea nada. Los dos quedaron peor que tirar al azar (1.099) en estos ocho: un solo triunfo local, cinco visitas y dos empates, y el favorito acertó 2 de 8. El Poisson entró en P1 y P2 y le fue mejor que al mercado (1.054), con dos partidos no dice nada.
+
+Qué falló: nada del proceso que se pueda señalar todavía; fue una tanda de visitantes contra favoritos locales de 43% a 51%. Queda como observación de un concurso, no como regla. Pesos sin cambio (17 de 60 partidos para revisarlos).

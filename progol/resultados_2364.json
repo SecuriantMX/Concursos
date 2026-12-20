@@ -1,0 +1,60 @@
+{
+ "corte": "2026-12-20 07:50 CDMX",
+ "nota": "Parcial: 8 de 14 jugados. Marcadores de la página de resultados por día de betexplorer, leída el 20-dic a las 07:47 CDMX (trae marcador final y parciales por tiempo). Cruce con segunda fuente en P1, P2, P5 y P6; P7, P9, P13 y P14 quedan con una sola fuente hasta el cotejo oficial.",
+ "partidos": {
+  "P1": {
+   "marcador": "0-2",
+   "res": "V",
+   "fecha": "2026-12-19",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19",
+   "fuente2": "https://www.mundodeportivo.com/futbol/laliga/20261219/1004263187/valencia-espanyol-directo-sigue-partido-laliga-ea-sports-vivo.html"
+  },
+  "P2": {
+   "marcador": "1-3",
+   "res": "V",
+   "fecha": "2026-12-19",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19",
+   "fuente2": "https://www.facebook.com/tiempofueraxelagt/posts/s%C3%A1bado-de-f%C3%BAtbol-en-la-liga-espa%C3%B1ola-la-jornada-17-de-laliga-ea-sports-20262027/122243874656366032/",
+   "nota": "La segunda fuente es un resumen de jornada en redes, de menor calidad; coincide."
+  },
+  "P5": {
+   "marcador": "1-1",
+   "res": "E",
+   "fecha": "2026-12-19",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19",
+   "fuente2": "https://www.rainews.it/maratona/2026/12/calcio-serie-a-giornata-16-frosinone-lazio-lecce-inter-sassuolo-parma-milan-como-roma-juventus-risultati-cronaca-aggiornamenti-diretta-highlights-sintesi-video-b639c523-410b-4a90-8db6-ab4a8cc604fb.html"
+  },
+  "P6": {
+   "marcador": "0-3",
+   "res": "V",
+   "fecha": "2026-12-19",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19",
+   "fuente2": "https://www.rainews.it/maratona/2026/12/calcio-serie-a-giornata-16-frosinone-lazio-lecce-inter-sassuolo-parma-milan-como-roma-juventus-risultati-cronaca-aggiornamenti-diretta-highlights-sintesi-video-b639c523-410b-4a90-8db6-ab4a8cc604fb.html"
+  },
+  "P7": {
+   "marcador": "1-3",
+   "res": "V",
+   "fecha": "2026-12-20",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=20",
+   "nota": "Parciales 1:0 y 0:3. Una sola fuente."
+  },
+  "P9": {
+   "marcador": "2-0",
+   "res": "L",
+   "fecha": "2026-12-19",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19"
+  },
+  "P13": {
+   "marcador": "0-1",
+   "res": "V",
+   "fecha": "2026-12-19",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19"
+  },
+  "P14": {
+   "marcador": "2-2",
+   "res": "E",
+   "fecha": "2026-12-19",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19"
+  }
+ }
+}
