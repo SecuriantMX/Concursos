@@ -1,6 +1,6 @@
 {
- "corte": "2026-12-20 07:50 CDMX",
- "nota": "Parcial: 8 de 14 jugados. Marcadores de la página de resultados por día de betexplorer, leída el 20-dic a las 07:47 CDMX (trae marcador final y parciales por tiempo). Cruce con segunda fuente en P1, P2, P5 y P6; P7, P9, P13 y P14 quedan con una sola fuente hasta el cotejo oficial.",
+ "corte": "2026-12-21 07:50 CDMX",
+ "nota": "Parcial: 13 de 14 jugados; falta P3 (Athletic-Betis, lunes 21 a las 14:00 CDMX). Marcadores de la página de resultados por día de betexplorer (trae marcador final y parciales por tiempo), leída el 20-dic a las 07:47 y el 21-dic a las 07:46 CDMX. Cruce con prensa en P1, P5, P6 y P8; con publicaciones en redes, de menor calidad, en P2, P11 y P12. P4, P7, P9, P10, P13 y P14 quedan con una sola fuente hasta el cotejo oficial.",
  "partidos": {
   "P1": {
    "marcador": "0-2",
@@ -16,6 +16,12 @@
    "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19",
    "fuente2": "https://www.facebook.com/tiempofueraxelagt/posts/s%C3%A1bado-de-f%C3%BAtbol-en-la-liga-espa%C3%B1ola-la-jornada-17-de-laliga-ea-sports-20262027/122243874656366032/",
    "nota": "La segunda fuente es un resumen de jornada en redes, de menor calidad; coincide."
+  },
+  "P4": {
+   "marcador": "2-1",
+   "res": "L",
+   "fecha": "2026-12-20",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=20"
   },
   "P5": {
    "marcador": "1-1",
@@ -38,11 +44,40 @@
    "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=20",
    "nota": "Parciales 1:0 y 0:3. Una sola fuente."
   },
+  "P8": {
+   "marcador": "2-2",
+   "res": "E",
+   "fecha": "2026-12-20",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=20",
+   "fuente2": "https://www.gazzetta.it/Calcio/Serie-A/Atalanta/20-12-2026/atalanta-napoli-live-risultato-e-gol-in-diretta-serie-a.shtml"
+  },
   "P9": {
    "marcador": "2-0",
    "res": "L",
    "fecha": "2026-12-19",
    "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19"
+  },
+  "P10": {
+   "marcador": "1-5",
+   "res": "V",
+   "fecha": "2026-12-20",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=20"
+  },
+  "P11": {
+   "marcador": "0-2",
+   "res": "V",
+   "fecha": "2026-12-20",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=20",
+   "fuente2": "https://www.instagram.com/p/DhLLew5I076/",
+   "nota": "La segunda fuente es una publicación en redes, de menor calidad; coincide."
+  },
+  "P12": {
+   "marcador": "2-2",
+   "res": "E",
+   "fecha": "2026-12-20",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=20",
+   "fuente2": "https://www.facebook.com/groups/1620750411797109/posts/2449077625631046/",
+   "nota": "La segunda fuente es una publicación en redes, de menor calidad; coincide."
   },
   "P13": {
    "marcador": "0-1",

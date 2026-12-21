@@ -584,3 +584,20 @@ Boleto: 4 de 8 jugados. Fallaron P1, P6 y P7 (sencillos al local, ganó la visit
 Modelo contra mercado: log-loss 1.160 contra 1.162, diferencia de +0.002 ± 0.009, o sea nada. Los dos quedaron peor que tirar al azar (1.099) en estos ocho: un solo triunfo local, cinco visitas y dos empates, y el favorito acertó 2 de 8. El Poisson entró en P1 y P2 y ahí le fue un poco mejor que al mercado (1.054 contra 1.077); con dos partidos no dice nada.
 
 Qué falló: nada del proceso que se pueda señalar todavía; fue una tanda de visitantes contra favoritos locales de 43% a 51%. Queda como observación de un concurso, no como regla. Pesos sin cambio (17 de 60 partidos para revisarlos).
+
+### 2026-12-21, Progol 2364 con 13 de 14 jugados
+
+Resultados nuevos, corte 07:50 CDMX:
+- P4: Nottingham Forest 2-1 Everton (L).
+- P8: Atalanta 2-2 Napoli (E).
+- P10: Union Berlin 1-5 Hoffenheim (V).
+- P11: Standard Lieja 0-2 Anderlecht (V).
+- P12: Union SG 2-2 Club Brujas (E).
+
+Salen de la página de resultados por día de betexplorer, leída el 21-dic a las 07:46 CDMX. Cruce con prensa en P8 (Gazzetta) y con publicaciones en redes, de menor calidad, en P11 y P12. P4 y P10 quedan con una sola fuente hasta el cotejo oficial. Falta P3 (Athletic–Betis, hoy a las 14:00 CDMX).
+
+Boleto: 7 de 13. Fallos nuevos: P8 (doble LV, salió empate) y P12 (sencillo L, salió empate). Con P3 pendiente termina en 7 u 8, dentro del intervalo de 90% que se dio antes del cierre (6 a 11) y abajo del esperado (8.4).
+
+Modelo contra mercado en 13 partidos: log-loss 1.098 contra 1.100, diferencia de +0.001 ± 0.006. Los dos quedaron al nivel del azar (1.099). El favorito acertó 5 de 13.
+
+Qué falló: la jornada salió con 2 triunfos locales, 4 empates y 7 visitas. Los cuatro fallos en sencillo fueron locales favoritos de 43% a 51%, y los dos dobles LV cayeron en empate. Sigue siendo una observación de un concurso; no se toca nada. Pesos sin cambio (17 de 60).
