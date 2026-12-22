@@ -601,3 +601,21 @@ Boleto: 7 de 13. Fallos nuevos: P8 (doble LV, salió empate) y P12 (sencillo L, 
 Modelo contra mercado en 13 partidos: log-loss 1.098 contra 1.100, diferencia de +0.001 ± 0.006. Los dos quedaron al nivel del azar (1.099). El favorito acertó 5 de 13.
 
 Qué falló: la jornada salió con 2 triunfos locales, 4 empates y 7 visitas. Los cuatro fallos en sencillo fueron locales favoritos de 43% a 51%, y los dos dobles LV cayeron en empate. Sigue siendo una observación de un concurso; no se toca nada. Pesos sin cambio (17 de 60).
+
+### 2026-12-22, Progol 2364 cerrado y cotejado con la fuente oficial
+
+Último resultado: P3 Athletic Bilbao 2-1 Betis (L), jugado el 21-dic; página de resultados por día de betexplorer, leída el 22-dic a las 07:45 CDMX.
+
+Fuente oficial: PDF de resultados del 21-dic de loterianacional.gob.mx, leído el 22-dic a las 07:47 CDMX. Combinación oficial V V L L E V V E L V V E V E; coincide con la registrada en cancha en los 14 partidos, así que los marcadores que tenían una sola fuente quedan confirmados en su signo.
+
+Premios oficiales: sin ganador de 14 y sin fila de 13. 2° lugar, 12 aciertos: 34 quinielas a $38,793.60. 3°, 11 aciertos: 447 a $2,581.90. 4°, 10 aciertos: 2,910 a $396.60. 5°, 9 aciertos: 13,858 a $95.17. Total repartido $4,946,063.56 (las filas suman exactamente ese total). La bolsa del siguiente concurso no salió en el texto del PDF: NO ENCONTRADO.
+
+Boleto: 8 de 14, sin premio; se perdieron los $1,080. Cae dentro del intervalo de 90% que se dio antes del cierre (6 a 11) y un poco abajo del esperado (8.4). Fallos: P1, P6 y P7 (sencillos al local, ganó la visita), P12 (sencillo al local, empate) y P5 y P8 (dobles LV, empate). Acertaron los dos triples y el doble de P2. El boleto alterno de mercado solo (doble en P9 en vez de P2) habría quedado igual, en 8.
+
+Modelo contra mercado en 14 partidos: log-loss 1.073 contra 1.074, diferencia de +0.001 ± 0.005; Brier 0.643 los dos. Apenas mejor que el azar (1.099). El favorito acertó 6 de 14. En los tres partidos con Poisson: 0.950 contra 0.964 del mercado; tres partidos no dicen nada. Acumulado: final 1.024 en 118 partidos, mercado 1.025 en 116.
+
+Qué falló: la jornada salió con 3 locales, 4 empates y 7 visitas. No hay un error de proceso identificado; es una observación de un concurso y no sube a regla. Pesos sin cambio (17 de 60 partidos para revisarlos).
+
+PENDIENTE antes del próximo boleto: en este concurso los lugares de premio se recorrieron. Como nadie hizo 14 ni 13, el 2° lugar fue 12 aciertos y se pagó hasta 9. En los concursos 2360 a 2363 los lugares fueron 14, 13, 12, 11 y 10, y la parte de economía de `correr.py` supone eso mismo: premio por número fijo de aciertos y nada por debajo de 10. Con un solo caso no se cambia código; hay que leer la regla oficial de Progol sobre lugares de premio y entonces modelar por lugar. Mientras tanto la cifra de "probabilidad de no cobrar nada" debe leerse como "probabilidad de hacer menos de 10". Ojo también con que el premio de 12 aciertos de este concurso es de 2° lugar y no es comparable con los de 12 aciertos de concursos anteriores, que eran de 3° lugar.
+
+Concurso nuevo: Progol 2365, a la venta del lunes 21 al viernes 25 de diciembre de 2026 hasta las 17:00 horas (no las 21:00 de costumbre); juegos del sábado 26 al lunes 28. Imagen oficial de loterianacional.gob.mx/Progol/Quiniela leída el 22-dic a las 07:48 CDMX. No se armó boleto.

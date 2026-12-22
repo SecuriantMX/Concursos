@@ -1,6 +1,6 @@
 {
- "corte": "2026-12-21 07:50 CDMX",
- "nota": "Parcial: 13 de 14 jugados; falta P3 (Athletic-Betis, lunes 21 a las 14:00 CDMX). Marcadores de la página de resultados por día de betexplorer (trae marcador final y parciales por tiempo), leída el 20-dic a las 07:47 y el 21-dic a las 07:46 CDMX. Cruce con prensa en P1, P5, P6 y P8; con publicaciones en redes, de menor calidad, en P2, P11 y P12. P4, P7, P9, P10, P13 y P14 quedan con una sola fuente hasta el cotejo oficial.",
+ "corte": "2026-12-22 07:50 CDMX",
+ "nota": "Completo y cotejado con la fuente oficial el 22-dic: 14 de 14 coinciden.",
  "partidos": {
   "P1": {
    "marcador": "0-2",
@@ -16,6 +16,13 @@
    "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19",
    "fuente2": "https://www.facebook.com/tiempofueraxelagt/posts/s%C3%A1bado-de-f%C3%BAtbol-en-la-liga-espa%C3%B1ola-la-jornada-17-de-laliga-ea-sports-20262027/122243874656366032/",
    "nota": "La segunda fuente es un resumen de jornada en redes, de menor calidad; coincide."
+  },
+  "P3": {
+   "marcador": "2-1",
+   "res": "L",
+   "fecha": "2026-12-21",
+   "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=21",
+   "nota": "Parciales 0:1 y 2:0."
   },
   "P4": {
    "marcador": "2-1",
@@ -91,5 +98,60 @@
    "fecha": "2026-12-19",
    "fuente": "https://www.betexplorer.com/football/results/?year=2026&month=12&day=19"
   }
+ },
+ "oficial": {
+  "combinacion_progol": "V V L L E V V E L V V E V E",
+  "combinacion_revancha": null,
+  "premios_progol": [
+   [
+    14,
+    0,
+    null
+   ],
+   [
+    12,
+    34,
+    38793.6
+   ],
+   [
+    11,
+    447,
+    2581.9
+   ],
+   [
+    10,
+    2910,
+    396.6
+   ],
+   [
+    9,
+    13858,
+    95.17
+   ]
+  ],
+  "lugares_progol": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "premios_revancha": [
+   [
+    7,
+    468,
+    6820.18
+   ]
+  ],
+  "columnas_premios": [
+   "aciertos",
+   "quinielas ganadoras",
+   "premio por quiniela sencilla"
+  ],
+  "total_progol": 4946063.56,
+  "bolsa_siguiente_progol": null,
+  "fuente": "https://loterianacional.gob.mx/Documentos/juegos/Concursosysorteos/Mascarillas/resultados%202026-12-21.pdf",
+  "leido": "2026-12-22 07:47 CDMX",
+  "nota": "PDF leído como texto. Sin ganador de 14 y sin fila de 13: el PDF pone 2° lugar = 12 aciertos, 3° = 11, 4° = 10 y 5° = 9, o sea que los lugares se recorrieron un nivel respecto a los concursos 2360 a 2363 (14, 13, 12, 11, 10). Las cantidades cuadran: los ganadores suman 17,249 y ganadores por premio dan exactamente $4,946,063.56, los totales que trae el PDF. Revancha: 468 x $6,820.18 = $3,191,844.24; su combinación no sale en el texto (NO ENCONTRADO) y no se jugó. La bolsa garantizada del siguiente concurso tampoco sale en el texto (NO ENCONTRADO). La combinación oficial coincide con la registrada en cancha en los 14 partidos."
  }
 }
